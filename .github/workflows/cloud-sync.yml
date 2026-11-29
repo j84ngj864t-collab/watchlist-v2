@@ -19,15 +19,72 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Merge cloud_updates.json into index.html
+      - name: Merge cloud_updates.json, fetch Massive bars for new tickers & update index.html
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
         run: |
           python3 - << 'PY'
-          import json, re
+          import json, os, re, sys
           from pathlib import Path
+          sys.path.insert(0, "build")
+          import build
+
           upd_path = Path("build/data/cloud_updates.json")
           if not upd_path.exists():
               raise SystemExit(0)
           upd = json.loads(upd_path.read_text(encoding="utf-8"))
+
+          # If new stocks were added from mobile/Drive, register them in build.py & research.json and fetch Massive bars
+          new_stocks = upd.get("stocks") or []
+          if new_stocks:
+              bpy = Path("build/build.py")
+              btxt = bpy.read_text(encoding="utf-8")
+              rpath = Path("build/data/research.json")
+              rarr = json.loads(rpath.read_text(encoding="utf-8"))
+              r_by_t = {x["ticker"]: i for i, x in enumerate(rarr)}
+              tickers_to_fetch = []
+              for st in new_stocks:
+                  tk = st["ticker"]
+                  if f'"{tk}"' not in btxt:
+                      btxt = btxt.replace('TICKERS = [', f'TICKERS = ["{tk}",', 1)
+                  r_entry = {k: v for k, v in st.items() if k not in ("bars", "maPress", "price", "date", "sma20", "sma60", "smaPct", "smaPos", "pressure", "pressNote", "rows_total", "series_start", "api_status")}
+                  if tk in r_by_t:
+                      rarr[r_by_t[tk]] = r_entry
+                  else:
+                      rarr.append(r_entry)
+                  if not st.get("bars"):
+                      tickers_to_fetch.append(tk)
+              bpy.write_text(btxt, encoding="utf-8")
+              rpath.write_text(json.dumps(rarr, ensure_ascii=False, indent=2), encoding="utf-8")
+
+              if tickers_to_fetch and os.environ.get("MASSIVE_API_KEY"):
+                  build.RAW.mkdir(parents=True, exist_ok=True)
+                  build.fetch_massive_daily(tickers_to_fetch, force=True)
+                  cnbc = build.fetch_cnbc_quotes(tickers_to_fetch)
+                  cnbc_map = {r["symbol"]: r for r in cnbc if r.get("symbol")}
+                  updated_list = []
+                  for st in new_stocks:
+                      tk = st["ticker"]
+                      if tk in tickers_to_fetch:
+                          r_entry = next(x for x in rarr if x["ticker"] == tk)
+                          proc = build.process_stock(r_entry, cnbc_map)
+                          bars = build.bars_from_massive(build.RAW / "massive" / f"{tk}.json")
+                          closes = [b["c"] for b in bars]
+                          s50_arr = build.sma(closes, 50)
+                          sma50 = round(s50_arr[-1], 4) if s50_arr and s50_arr[-1] is not None else None
+                          low20 = min(b["l"] for b in bars[-21:-1]) if len(bars) >= 21 else None
+                          vols20 = [b["v"] for b in bars[-21:-1]] if len(bars) >= 21 else []
+                          vr = round(bars[-1]["v"] / (sum(vols20) / len(vols20)), 2) if vols20 and sum(vols20) > 0 else None
+                          proc["px"] = {"date": proc.get("date"), "close": proc.get("price"), "sma20": proc.get("sma20"), "sma50": sma50, "low20": low20, "volRatio": vr}
+                          if proc.get("price") is not None and sma50 is not None and proc.get("sma20") is not None:
+                              if proc["price"] < sma50 and proc["sma20"] < sma50:
+                                  proc["call"] = [{"t": "不建議", "k": "no"}, {"t": "價格規則，非基本面", "k": "soft"}]
+                                  proc["callNote"] = "依統一趨勢規則（收盤低於 SMA50 且 SMA20 低於 SMA50）列為不建議（價格規則，非基本面否決，也不是賣出指令）。"
+                          updated_list.append(proc)
+                      else:
+                          updated_list.append(st)
+                  new_stocks = updated_list
+
           for hp in [Path("index.html"), Path("build/templates/redesign_template.html")]:
               if not hp.exists():
                   continue
@@ -41,25 +98,27 @@ jobs:
                           if k not in merged:
                               merged[k] = v
                       html = html[:mr.start(2)] + json.dumps(merged, ensure_ascii=False) + html[mr.end(2):]
-              if upd.get("stocks"):
+              if new_stocks:
                   mp = re.search(r'(<script[^>]*id="payload"[^>]*>)([\s\S]*?)(</script>)', html)
                   if mp:
                       pl = json.loads(mp.group(2))
                       by_t = {s["ticker"]: i for i, s in enumerate(pl.get("stocks", []))}
-                      for st in upd["stocks"]:
+                      for st in new_stocks:
                           if st["ticker"] in by_t:
                               pl["stocks"][by_t[st["ticker"]]] = st
                           else:
                               pl["stocks"].append(st)
+                      if pl.get("cats") and pl["cats"][0]["id"] == "all":
+                          pl["cats"][0]["blurb"] = re.sub(r'\d+\s*檔', f'{len(pl["stocks"])} 檔', pl["cats"][0]["blurb"], count=1)
                       html = html[:mp.start(2)] + json.dumps(pl, ensure_ascii=False, separators=(",", ":")) + html[mp.end(2):]
               hp.write_text(html, encoding="utf-8")
           PY
-      - name: Commit updated index.html
+      - name: Commit updated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html build/templates/redesign_template.html
-          git diff --cached --quiet || git commit -m "chore: sync cloud research update"
+          git add index.html build/build.py build/data/research.json build/templates/redesign_template.html
+          git diff --cached --quiet || git commit -m "chore: sync cloud research & Massive bars"
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
