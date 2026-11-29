@@ -1,0 +1,68 @@
+name: Cloud Sync from Google Drive
+
+on:
+  push:
+    paths:
+      - "build/data/cloud_updates.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  merge-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Merge cloud_updates.json into index.html
+        run: |
+          python3 - << 'PY'
+          import json, re
+          from pathlib import Path
+          upd_path = Path("build/data/cloud_updates.json")
+          if not upd_path.exists():
+              raise SystemExit(0)
+          upd = json.loads(upd_path.read_text(encoding="utf-8"))
+          for hp in [Path("index.html"), Path("build/templates/redesign_template.html")]:
+              if not hp.exists():
+                  continue
+              html = hp.read_text(encoding="utf-8")
+              if upd.get("reports"):
+                  mr = re.search(r'(<script[^>]*id="reports-data"[^>]*>)([\s\S]*?)(</script>)', html)
+                  if mr:
+                      reps = json.loads(mr.group(2))
+                      merged = dict(upd["reports"])
+                      for k, v in reps.items():
+                          if k not in merged:
+                              merged[k] = v
+                      html = html[:mr.start(2)] + json.dumps(merged, ensure_ascii=False) + html[mr.end(2):]
+              if upd.get("stocks"):
+                  mp = re.search(r'(<script[^>]*id="payload"[^>]*>)([\s\S]*?)(</script>)', html)
+                  if mp:
+                      pl = json.loads(mp.group(2))
+                      by_t = {s["ticker"]: i for i, s in enumerate(pl.get("stocks", []))}
+                      for st in upd["stocks"]:
+                          if st["ticker"] in by_t:
+                              pl["stocks"][by_t[st["ticker"]]] = st
+                          else:
+                              pl["stocks"].append(st)
+                      html = html[:mp.start(2)] + json.dumps(pl, ensure_ascii=False, separators=(",", ":")) + html[mp.end(2):]
+              hp.write_text(html, encoding="utf-8")
+          PY
+      - name: Commit updated index.html
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html build/templates/redesign_template.html
+          git diff --cached --quiet || git commit -m "chore: sync cloud research update"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - uses: actions/deploy-pages@v4
