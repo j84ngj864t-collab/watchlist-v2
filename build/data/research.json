@@ -5229,5 +5229,35 @@
     "earnLine": "Q4 FY2026 已於 2026-11-04 公布；Q1 FY2027 指引營收 104–112 億、Non-GAAP EPS $2.15–$2.35",
     "earnDetail": "【司】Q4 FY26 Non-GAAP 營收 104 億美元（GAAP 103.2 億，−8% YoY），Non-GAAP EPS $2.17（−28% YoY）。",
     "src": "Qualcomm Q4 FY2026 財報新聞稿／AlphaSense／Admiral Markets（2026-11-04）；價量：Massive 拆股調整日線，DELAYED，非官方收盤。"
+  },
+  {
+    "ticker": "ARM",
+    "name": "Arm Holdings plc（CPU 架構授權、AI 資料中心與 AGI CPU）",
+    "cat": "chip",
+    "subgroup": "IP 授權／AI CPU",
+    "asOf": "2026-11-29 台北",
+    "call": [
+      {
+        "t": "觀望",
+        "k": "watch"
+      }
+    ],
+    "callNote": "新加入研究標的，依 Q2 FY2027 財報與 Massive 最新日線建立；套用統一趨勢規則判讀。非買賣指令。",
+    "changed": true,
+    "changeLabel": "新增標的",
+    "changeReason": "使用者指定新增 ARM；依 Q2 FY2027 財報與 Massive 最新日線建立。",
+    "pe": "—",
+    "peHint": "待補已審估值口徑",
+    "gm": "Q2 FY27 調整後毛利率 97.9%（去年同期 98.2%）；AGI CPU 初版預期 30% 後段至 40% 初段",
+    "gmHint": "Q2 FY2027 財報新聞稿／法說【司】",
+    "reasonLine": "【司】Q2 FY27 營收 14.43 億美元（+27% YoY）、授權金創高 +50%，AGI CPU 兩年目標上調至 20 億美元；但 QCOM 訴訟與手機權利金放緩仍在。",
+    "up": "① 趨勢條件解除（收盤站上 SMA50 或 SMA20 重回 SMA50 之上）且帶量（b ≥ 1.0）站穩月線；② Q3 FY27（12 月季）營收達 15.4 億美元 ±5,000 萬指引、AGI CPU 按期於 Q4 FY27 開始商業出貨，且與 QCOM 訴訟未出現 5 年暫停權利金的不利裁決。",
+    "down": "① 若收盤 < SMA50 且 SMA20 < SMA50（統一趨勢規則）或帶量跌破前 20 日低；② 聯邦法官裁定 QCOM 可暫停支付權利金（影響約占總營收 9%）、手機權利金進一步轉弱或 AGI CPU 交付延後。",
+    "note": "【司】Q2 FY27 權利金 6.7 億美元（+8% YoY，資料中心翻倍，頂級雲端廠市占逾 50%）；Non-GAAP 營業利益率擴張至 44.2%、EPS $0.52。Q3 FY27 指引營收 15.4 億（+24% YoY）、Non-GAAP EPS 約 $0.56。",
+    "risks": "【司／媒】高通（QCOM，約占 FY26 營收 9%）授權訴訟中，10/13 陪審團認定 ARM 部分違約，聯邦法官尚待裁決 QCOM 能否依約暫停支付長達 5 年權利金；此外智慧型手機記憶體價格壓力使 Q3 權利金成長預期放緩至低個位數，且轉向 AGI CPU 實體晶片初期將稀釋整體毛利率。",
+    "gaps": "初版加入卡片，後續可依 20-F 補齊完整現金流與估值對照。",
+    "earnLine": "Q2 FY2027 已於 2026-11-04 公布；Q3 指引營收 15.4 億美元、Non-GAAP EPS ~$0.56",
+    "earnDetail": "【司】Q2 FY27 營收 14.43 億（+27% YoY），授權及其他 7.73 億（+50%），權利金 6.70 億（+8%），Non-GAAP EPS $0.52。",
+    "src": "Arm Q2 FY2027 財報／BigGo Finance／Seeking Alpha／Reuters（2026-10–11）；價量：Massive 拆股調整日線，DELAYED，非官方收盤。"
   }
 ]
