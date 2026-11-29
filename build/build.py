@@ -31,7 +31,7 @@ HOST = "api.massive.com"
 # Do not hardcode a key or a machine-specific path. See read_key().
 KEY_PATH = None  # unused; kept so older comments still parse. Prefer MASSIVE_API_KEY.
 MIN_GAP = 13.0
-TICKERS = ["AAPL","ACN","AFRM","AMD","AMZN","ANT","APP","AVGO","CL","CMCSA","COHR","COST","CRM","CRWD","DUOL","EBAY","FTNT","GD","GOOG","HAPN","HUBS","IBM","INTC","ITW","KO","LITE","LLY","LMT","META","MRVL","MRNA","MSFT","NET","NOW","NVDA","OKTA","ORCL","PANW","PG","PGY","PINS","PLTR","QCOM","RDDT","RLAY","S","SHOP","SNOW","SOFI","SOXX","SPCX","SPOT","TMDX","TSM","UPST","VEEV","ZS"]
+TICKERS = ["SNDK","AAPL","ACN","AFRM","AMD","AMZN","ANT","APP","AVGO","CL","CMCSA","COHR","COST","CRM","CRWD","DUOL","EBAY","FTNT","GD","GOOG","HAPN","HUBS","IBM","INTC","ITW","KO","LITE","LLY","LMT","META","MRVL","MRNA","MSFT","NET","NOW","NVDA","OKTA","ORCL","PANW","PG","PGY","PINS","PLTR","QCOM","RDDT","RLAY","S","SHOP","SNOW","SOFI","SOXX","SPCX","SPOT","TMDX","TSM","UPST","VEEV","ZS"]
 SPCX_START = "2026-06-12"
 DAILY_START = "2024-11-01"
 UA = "WatchlistDashboard/1.0 (personal research; local offline page)"
