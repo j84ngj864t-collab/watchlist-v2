@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Merge cloud_updates.json, fetch Massive bars for new tickers & update index.html
+      - name: Process cloud updates (add/update/remove stocks & reports)
         env:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
         run: |
@@ -34,13 +34,21 @@ jobs:
               raise SystemExit(0)
           upd = json.loads(upd_path.read_text(encoding="utf-8"))
 
-          # If new stocks were added from mobile/Drive, register them in build.py & research.json and fetch Massive bars
+          bpy = Path("build/build.py")
+          btxt = bpy.read_text(encoding="utf-8")
+          rpath = Path("build/data/research.json")
+          rarr = json.loads(rpath.read_text(encoding="utf-8"))
+
+          # 1. Remove tickers if requested
+          rem = set(upd.get("remove_tickers") or [])
+          if rem:
+              for tk in rem:
+                  btxt = btxt.replace(f'"{tk}",', '').replace(f',"{tk}"', '')
+              rarr = [x for x in rarr if x.get("ticker") not in rem]
+
+          # 2. Add/update stocks & fetch Massive bars if missing
           new_stocks = upd.get("stocks") or []
           if new_stocks:
-              bpy = Path("build/build.py")
-              btxt = bpy.read_text(encoding="utf-8")
-              rpath = Path("build/data/research.json")
-              rarr = json.loads(rpath.read_text(encoding="utf-8"))
               r_by_t = {x["ticker"]: i for i, x in enumerate(rarr)}
               tickers_to_fetch = []
               for st in new_stocks:
@@ -54,8 +62,6 @@ jobs:
                       rarr.append(r_entry)
                   if not st.get("bars"):
                       tickers_to_fetch.append(tk)
-              bpy.write_text(btxt, encoding="utf-8")
-              rpath.write_text(json.dumps(rarr, ensure_ascii=False, indent=2), encoding="utf-8")
 
               if tickers_to_fetch and os.environ.get("MASSIVE_API_KEY"):
                   build.RAW.mkdir(parents=True, exist_ok=True)
@@ -85,6 +91,10 @@ jobs:
                           updated_list.append(st)
                   new_stocks = updated_list
 
+          bpy.write_text(btxt, encoding="utf-8")
+          rpath.write_text(json.dumps(rarr, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          # 3. Update index.html & redesign_template.html
           for hp in [Path("index.html"), Path("build/templates/redesign_template.html")]:
               if not hp.exists():
                   continue
@@ -98,10 +108,12 @@ jobs:
                           if k not in merged:
                               merged[k] = v
                       html = html[:mr.start(2)] + json.dumps(merged, ensure_ascii=False) + html[mr.end(2):]
-              if new_stocks:
+              if rem or new_stocks:
                   mp = re.search(r'(<script[^>]*id="payload"[^>]*>)([\s\S]*?)(</script>)', html)
                   if mp:
                       pl = json.loads(mp.group(2))
+                      if rem:
+                          pl["stocks"] = [s for s in pl.get("stocks", []) if s.get("ticker") not in rem]
                       by_t = {s["ticker"]: i for i, s in enumerate(pl.get("stocks", []))}
                       for st in new_stocks:
                           if st["ticker"] in by_t:
@@ -118,7 +130,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add index.html build/build.py build/data/research.json build/templates/redesign_template.html
-          git diff --cached --quiet || git commit -m "chore: sync cloud research & Massive bars"
+          git diff --cached --quiet || git commit -m "chore: sync cloud research & watchlist changes"
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
