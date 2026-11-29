@@ -12,7 +12,7 @@ permissions:
   id-token: write
 
 jobs:
-  merge-and-deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,14 +39,12 @@ jobs:
           rpath = Path("build/data/research.json")
           rarr = json.loads(rpath.read_text(encoding="utf-8"))
 
-          # 1. Remove tickers if requested
           rem = set(upd.get("remove_tickers") or [])
           if rem:
               for tk in rem:
                   btxt = btxt.replace(f'"{tk}",', '').replace(f',"{tk}"', '')
               rarr = [x for x in rarr if x.get("ticker") not in rem]
 
-          # 2. Add/update stocks & fetch Massive bars if missing
           new_stocks = upd.get("stocks") or []
           if new_stocks:
               r_by_t = {x["ticker"]: i for i, x in enumerate(rarr)}
@@ -94,7 +92,6 @@ jobs:
           bpy.write_text(btxt, encoding="utf-8")
           rpath.write_text(json.dumps(rarr, ensure_ascii=False, indent=2), encoding="utf-8")
 
-          # 3. Update index.html & redesign_template.html
           for hp in [Path("index.html"), Path("build/templates/redesign_template.html")]:
               if not hp.exists():
                   continue
@@ -132,8 +129,20 @@ jobs:
           git add index.html build/build.py build/data/research.json build/templates/redesign_template.html
           git diff --cached --quiet || git commit -m "chore: sync cloud research & watchlist changes"
           git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: "."
-      - uses: actions/deploy-pages@v4
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
