@@ -1,50 +1,85 @@
 {
-  "updated_at_taipei": "2026-12-01 21:57",
+  "updated_at_taipei": "2026-12-06 12:06",
   "reports": {
+    "reports/weekly-20261206.html": {
+      "path": "reports/weekly-20261206.html",
+      "label": "📊 12/06 週報：NVDA 延遲 10-Q、非農轉負與財報總整理",
+      "date": "2026-12-06",
+      "title": "2026/12/06 美股觀察清單週報：AI 治理與總經雙重壓力測試",
+      "disclaimer": "條件式研究整理，非買進或賣出指令；價量由雲端排程依 Massive 拆股調整日線自動重算。",
+      "html": "<p>本週（美東 2026-11-30 至 12-04）市場同時遭遇<strong>總經數據分歧</strong>、<strong>OpenAI 營收傳聞</strong>與<strong>NVIDIA 延遲申報 10-Q</strong>三大衝擊，標普 500 單週收跌約 0.5%（12/04 跌 1.5%）、那斯達克 100 於 12/04 重挫 2.6%。</p><h3>一、總經與大盤：非農轉負但 12/09 升息壓力未消</h3><ul><li><strong>11 月非農就業（NFP）</strong>：意外減少 <strong>-6,000 人</strong>（共識 +90K、10 月 +165K），但失業率降至 <strong>4.0%</strong>（勞動力供給變動所致，BLS 2026-12-04）。就業降溫引發成長擔憂，但核心 PCE 仍達 3.3%，市場仍高度定價 12/09 FOMC 升息 1 碼。</li><li><strong>AI 需求雜音</strong>：WSJ 於 12/04 報導 OpenAI 11 月底營收增速持平且低於自身目標約 20%，壓抑 AI 基建類股評價。</li></ul><h3>二、半導體與系統關鍵事件</h3><ul><li><strong>NVDA（12/04 盤後重訊）</strong>：提交 Form 12b-25 延遲申報 Q3 FY27 10-Q（2006 年以來首次延遲，展延至 12/09），揭露財務報導內控存在<strong>「重大缺失（material weaknesses）」</strong>、董事會擴大調查 CEO 黃仁勳與前高層關係，並重估台灣部分受管制產品出貨的出口合規與會計影響（12/04 股價大跌約 7.8%）。</li><li><strong>MRVL（12/01 財報）</strong>：Q3 FY27 營收 $31.55 億（年增 52%）、資料中心年增 75% 達 $26.5 億（佔比 84%），Q4 指引上看 $39 億，惟 LITE 全股票併購案持續壓抑短期估值。</li><li><strong>AVGO / AMD（12/04 受拖累）</strong>：受 NVDA 與 OpenAI 消息拖累，12/04 分別下跌約 7.8% 與 8.0%；下週重點看 12/09 盤後 AVGO Q4 財報。</li></ul><h3>三、軟體與資安財報分化</h3><ul><li><strong>CRWD &amp; ZS（12/01）</strong>：CRWD Q3 FY27 淨增 ARR $4.192 億（+58% YoY）、總 ARR $62.6 億（+27%）、FCF $4.744 億；同日宣布以全股票協議收購 <strong>Zscaler（ZS）</strong>，企業價值約 $439 億。</li><li><strong>SNOW（12/02）</strong>：Q3 FY27 產品營收年增加速至 <strong>45%</strong>（$16.8 億）、淨留存率 129%，上調全年產品營收指引至 $62.32 億（+39%）。</li><li><strong>CRM（12/02）</strong>：Q3 營收 $116.3 億優於預期、營益率 36.4% 創高，但 Q4 營收與 cRPO 指引偏弱導致盤後大跌約 11%。</li></ul>"
+    },
     "reports/changelog.html": {
       "path": "reports/changelog.html",
       "label": "📋 網站更新歷程（Changelog）",
-      "date": "2026-12-01",
+      "date": "2026-12-06",
       "title": "watchlist-v2 網站更新歷程（新增與修改紀錄）",
       "disclaimer": "記錄看板功能、標的增刪、條件研究備註與雲端自動化流程的歷次異動。",
-      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板自改版上線以來的標的增刪、規則修正與系統更新紀錄（由新到舊排序）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目 / 標的</th><th>更新內容說明</th></tr></thead><tbody><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY（標普 500 ETF）</td><td>新增 <strong>SPY</strong>（追蹤 S&amp;P 500 指數，11/30 收盤 $732.92，對應 SPX 7,344.73），由雲端排程自動補抓 Massive 252 日線。</td></tr><tr><td>2026-11-29 15:10</td><td>新增 / 修正</td><td>更新歷程 &amp; COHR</td><td>新增本「網站更新歷程」頁面；確認並補齊 <strong>COHR</strong> 的 <code>cat: \"chip\"</code>（AI 晶片分類）與完整規則欄位。</td></tr><tr><td>2026-11-29 14:12</td><td>修改</td><td>COHR 備註</td><td>補入 11/24–11/27 底部墊高（Higher Lows）序列、董事 1,500 萬美元買進防線（$180.43），以及 12/03、12/09 FOMC、2027/01/27 FOMC、2027/02 上旬 Q2 財報四個檢核節點。</td></tr><tr><td>2026-11-29 14:00</td><td>刪除</td><td>ARM</td><td>依指令從觀察清單移除 <strong>ARM</strong>（經 <code>update_20261129_1400.json</code> 雲端同步刪除）。</td></tr><tr><td>2026-11-29 13:50</td><td>新增</td><td>SNDK（Sandisk）</td><td>新增 <strong>SNDK</strong> 至「AI 晶片」（子分類：AI 儲存／記憶體），並由雲端排程補抓 Massive 252 日線。</td></tr><tr><td>2026-11-29</td><td>系統修正</td><td>GitHub Actions</td><td>將 <code>cloud-sync.yml</code> 與 <code>daily-update.yml</code> 拆分為 <code>build</code> → <code>deploy</code> 雙工作階段，修正 <code>actions/deploy-pages@v4</code> 部署問題。</td></tr><tr><td>2026-11-28</td><td>新增報告</td><td>AI 晶片利率情境</td><td>新增《AI 晶片：三種加息情境關鍵價位對照》與 5% 美債殖利率＋強勢美元壓力分析。</td></tr><tr><td>2026-11-27</td><td>新增</td><td>QCOM（Qualcomm）</td><td>新增 <strong>QCOM</strong> 至「AI 晶片」（子分類：邊緣 AI／通訊晶片），並完成純靜態網頁改版與純雲端自動部署。</td></tr></tbody></table>"
+      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板自改版上線以來的標的增刪、規則修正與系統更新紀錄（由新到舊排序）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目 / 標的</th><th>更新內容說明</th></tr></thead><tbody><tr><td>2026-12-06 12:06</td><td>報價＋分析更新</td><td>全數標的 / 12/06 週報</td><td>觸發雲端重算全數 59 檔最新至 12/04 日線與均線狀態；更新 <strong>NVDA</strong>（12/04 延遲 10-Q 與內控重大缺失）、<strong>MRVL</strong>（Q3 營收 +52%）、<strong>CRWD / ZS</strong>（$439 億全股票併購）、<strong>SNOW</strong>（產品營收 +45%）、<strong>CRM</strong>（Q4 cRPO 指引偏弱）與 11 月非農（-6,000）分析，並新增《12/06 週報》。</td></tr><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY（標普 500 ETF）</td><td>新增 <strong>SPY</strong>（追蹤 S&amp;P 500 指數），歸入「價值股（大盤指數基準）」。</td></tr><tr><td>2026-11-29 15:10</td><td>新增 / 修正</td><td>更新歷程 &amp; COHR</td><td>新增「網站更新歷程」；補齊 <strong>COHR</strong> 的 <code>cat: \"chip\"</code> 與完整規則欄位。</td></tr><tr><td>2026-11-29 14:12</td><td>修改</td><td>COHR 備註</td><td>補入 11/24–11/27 底部墊高序列、董事 1,500 萬美元買進防線與四個檢核節點。</td></tr><tr><td>2026-11-29 14:00</td><td>刪除</td><td>ARM</td><td>依指令從觀察清單移除 <strong>ARM</strong>。</td></tr><tr><td>2026-11-29 13:50</td><td>新增</td><td>SNDK（Sandisk）</td><td>新增 <strong>SNDK</strong> 至「AI 晶片」（AI 儲存／記憶體）。</td></tr><tr><td>2026-11-27</td><td>新增</td><td>QCOM（Qualcomm）</td><td>新增 <strong>QCOM</strong> 至「AI 晶片」，並完成純靜態網頁改版與純雲端自動部署。</td></tr></tbody></table>"
     }
   },
   "stocks": [
     {
+      "ticker": "NVDA",
+      "cat": "chip",
+      "asOf": "2026-12-06 台北",
+      "reasonLine": "【事】12/04 盤後提交 Form 12b-25 延遲申報 Q3 FY27 10-Q（展延至 12/09），揭露內控重大缺失（material weaknesses）、董事會擴大調查高層關係，並重估台灣部分受管制產品出貨合規與會計影響；疊加 OpenAI 營收傳聞，12/04 股價大跌約 7.8%。維持不建議。",
+      "note": "【事】2026-12-04 盤後提交 Form 12b-25（2006 年以來首次延遲 10-Q），公司預計於展延期限 12/09 前補交截至 10/25 季度 10-Q。【事】文件揭露財務報導內部控制存在重大缺失（「高層未能樹立適當基調」及未依規申報關係），PwC FY26 內控意見不再可信賴；董事會調查涵蓋 CEO 黃仁勳與前 EVP Ajay Puri（涉及前 SMCI 銷售主管關係）及可能出口管制違規，並重新評估台灣部分受管制產品出貨的美國法規合規性與會計影響（雖暫未重編歷史財報）。【媒】12/04 同日 WSJ 報導 OpenAI 11 月底營收約低於目標 20%。",
+      "risks": "【事／媒】10-Q 延遲申報與內控重大缺失屬於公司治理與合規層級紅燈，若 12/09 前未能如期補交或衍生財報重編／出口管制處分，估值折價恐再擴大。"
+    },
+    {
+      "ticker": "MRVL",
+      "cat": "chip",
+      "asOf": "2026-12-06 台北",
+      "gm": "Q3 FY27 52.8%／58.4%",
+      "reasonLine": "【事】12/01 公布 Q3 FY27 營收 $31.55 億（年增 52%）、資料中心年增 75%（佔比 84%），Q4 指引上看 $39 億並上調 FY28 展望；惟 LITE 全股票併購稀釋疑慮仍在，須待雲端重算日線是否站穩 SMA20 與 SMA50。",
+      "note": "【事】Q3 FY27 財報（12/01 盤後）：營收 $31.55 億（+52% YoY），資料中心 $26.5 億（+75% YoY），Q4 FY27 營收指引 $39 億（資料中心年增翻倍）。【事】LITE 全股票併購案（每股 LITE 換 4.5 股 MRVL）持續推進，短期仍受套利折價與毛利稀釋疑慮壓抑；下一檢核點為 12/09 AVGO 財報與 FOMC。"
+    },
+    {
+      "ticker": "CRWD",
+      "cat": "security",
+      "asOf": "2026-12-06 台北",
+      "reasonLine": "【事】12/01 公布 Q3 FY27 淨增 ARR $4.192 億（+58% YoY）、總 ARR $62.6 億（+27%）、FCF $4.744 億，同日宣布以全股票協議收購 Zscaler（ZS，企業價值約 $439 億）。基本面強勁但估值極高（Fwd P/E >140x）且須消化大型併購整合。",
+      "note": "【事】Q3 FY27（12/01）：營收 $15.8 億（+28% YoY），期末 ARR $62.6 億，上調 FY27 ARR 指引中值至 $67.1 億，現金及約當現金 $53.7 億。【事】同日宣布全股票收購 Zscaler（ZS，EV 約 $439 億），須留意反壟斷審查進度與股本稀釋。"
+    },
+    {
+      "ticker": "ZS",
+      "cat": "security",
+      "asOf": "2026-12-06 台北",
+      "reasonLine": "【事】12/01 與 CrowdStrike（CRWD）達成全股票併購協議（企業價值約 $439 億），股價轉為與 CRWD 換股比例及監管審查進度高度連動。",
+      "note": "【事】12/01 宣布同意由 CRWD 以全股票方式收購（EV 約 $439 億）；後續追蹤重點轉為換股價差、股東會核准與反壟斷審查風險。"
+    },
+    {
+      "ticker": "SNOW",
+      "cat": "apps",
+      "asOf": "2026-12-06 台北",
+      "reasonLine": "【事】12/02 公布 Q3 FY27 產品營收 $16.8 億（年增加速至 45%，連四季加速）、淨留存率 129%，上調全年產品營收指引至 $62.32 億（+39%）、營益率目標升至 15%，AI 產品 CoCo／CoWork 帶動需求。",
+      "note": "【事】Q3 FY27 總營收 $17.4 億優於預期，Non-GAAP EPS $0.57（略低於共識 $0.60），但產品營收年增 45% 與全年指引上修帶動基本面顯著轉強；仍須對照雲端最新日線與統一趨勢規則。"
+    },
+    {
+      "ticker": "CRM",
+      "cat": "apps",
+      "asOf": "2026-12-06 台北",
+      "reasonLine": "【事】12/02 公布 Q3 營收 $116.3 億優於預期、Non-GAAP 營益率 36.4% 創高，但 Q4 營收與 cRPO 指引偏弱導致股價重挫約 11%。",
+      "note": "【事／媒】Q3 獲利能力創高，但 Q4 剩餘履約義務（cRPO）指引未達市場高標，反映企業軟體預算仍偏謹慎，須檢核最新日線是否守住前低。"
+    },
+    {
+      "ticker": "AVGO",
+      "cat": "chip",
+      "asOf": "2026-12-06 台北",
+      "note": "【媒】12/04 受 NVDA 延遲 10-Q 與 OpenAI 營收傳聞拖累下跌約 7.8%。【事】關鍵檢核時點為 12/09（美東盤後）Q4 FY26 財報，驗證客製化 AI ASIC 訂單與 2027 指引，同日迎來 FOMC 利率決議。"
+    },
+    {
+      "ticker": "AMD",
+      "cat": "chip",
+      "asOf": "2026-12-06 台北",
+      "note": "【媒】12/04 受半導體板塊與 OpenAI 營收未達標傳聞拖累單日下跌約 8.0%，持續壓抑在中期均線之下。"
+    },
+    {
       "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF Trust（標普 500 指數 ETF）",
       "cat": "value",
-      "subgroup": "大盤指數基準（S&P 500）",
-      "asOf": "2026-12-01 台北",
-      "call": [
-        { "t": "觀望", "k": "watch" },
-        { "t": "新加入・待雲端補 Massive 日線", "k": "soft" }
-      ],
-      "callNote": "以美股市場流動性最高的標普 500 ETF（SPY）代表標普指數接入看板，雲端將自動補抓 Massive 252 日線並套用統一趨勢規則判讀。非買賣指令。",
-      "changed": true,
-      "changeLabel": "新增指數基準",
-      "changeReason": "使用者指定加入標普指數；以可由 Massive Stocks 抓取完整日線的 SPY（11/30 收 $732.92，對應 SPX 7,344.73）建立基準卡。",
-      "price": 732.92,
-      "date": "2026-11-30",
-      "regClose": 732.92,
-      "regChangePct": 0.63,
-      "regLabel": "11/30 收盤（公開報價）",
-      "regHint": "待雲端補齊 Massive 拆股調整 252 日線",
-      "regSource": "StockAnalysis / Moomoo / Massive（2026-11-30）",
-      "pe": "—",
-      "peHint": "指數型 ETF；基準參考標普 500 整體估值",
-      "gm": "大盤指數基準（非單一公司）",
-      "gmHint": "追蹤 S&P 500 Index（11/30 收 7,344.73，+0.65%）",
-      "reasonLine": "【媒】標普 500（SPX）11/30 收 7,344.73（SPY 收 $732.92，+0.63%），距 10/06 歷史高點 7,818.93 回檔約 6.1%，年內仍漲 7.3%；目前貼近 200 日均線（~$733.34）測試方向，短線受 12/09 FOMC 升息預期與 10Y 殖利率逼近 5% 牽動。",
-      "up": "補齊 Massive 日線後，收盤帶量（量比 b ≥ 1.0×）站穩 SMA20、SMA50 與 200 日線（~$733.34）之上，且 12/09 FOMC 未出現超出市場預期的鷹派升息路徑。",
-      "down": "若觸發統一趨勢規則（收盤 < SMA50 且 SMA20 < SMA50）或帶量跌破前 20 日低；或 10Y 美債殖利率升破 5.0%／通膨數據迫使 Fed 擴大緊縮。",
-      "note": "【事／媒】SPY 11/30 收 $732.92（高 $735.74／低 $728.83，+0.63%），對應 SPX 收 7,344.73（+0.65%）；11 月全月 SPX 下跌約 3.1%–3.6%，但 11/20 低點以來反彈約 7%。【檢核節點】12/04 美國 11 月非農就業、12/09 FOMC 利率決議與點陣圖、12/10 美國 11 月 CPI。",
-      "risks": "【媒】10 月核心 PCE 年增 3.3% 強化 12/09 升息機率（95.7%），10Y 殖利率逼近 4.93%–5.0%；科技與半導體權重占比較高，若 AI 資本支出下修將拖累大盤。",
-      "gaps": "初版加入卡片，雲端同步將自動補齊 Massive 252 日線與各期均線。",
-      "earnLine": "指數基準・無單一財報日（關注 12/04 NFP、12/09 FOMC、12/10 CPI）",
-      "px": { "date": "2026-11-30", "close": 732.92, "volRatio": null },
-      "src": "StockAnalysis / Moomoo / Massive / Investing.com / Macrotrends（2026-11-30 收盤數據）。"
+      "asOf": "2026-12-06 台北",
+      "note": "【事／媒】12/04 因 11 月非農意外轉負（-6,000 人，失業率 4.0%）與 OpenAI／NVDA 消息衝擊，標普 500 單日下跌 1.5%（全週 -0.5%），再度測試 200 日均線支撐，VIX 回升至 20 以上。下週聚焦 12/09 FOMC 升息決議與點陣圖、12/10 11 月 CPI。"
     }
   ]
 }
