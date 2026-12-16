@@ -1,45 +1,66 @@
 {
-  "updated_at_taipei": "2026-12-13 12:38",
+  "updated_at_taipei": "2026-12-16 10:32",
   "reports": {
-    "reports/weekly-20261213.html": {
-      "path": "reports/weekly-20261213.html",
-      "label": "📊 12/13 週報：Fed 點陣圖轉鷹（4.6%）、AVGO 財報翻倍與 NVDA 10-Q 風險揭露",
-      "date": "2026-12-13",
-      "title": "2026/12/13 美股觀察清單週報：利率高原拉長至 2028，基本面與治理明顯分化",
-      "disclaimer": "條件式研究整理，非買進或賣出指令；全數 59 檔最新價量與月線壓力由雲端排程依 Massive 日線自動重算。",
-      "html": "<p>本週（美東 2026-12-07 至 12-11）迎來年底最重要的總經與企業檢核：聯準會如預期升息但<strong>2027 點陣圖明顯轉鷹</strong>，引發美股在 12/10 出現近 3% 的全面回檔；另一方面，<strong>Broadcom（AVGO）</strong>交出年增近倍的 AI 財報，與 <strong>NVIDIA（NVDA）</strong>補交 10-Q 揭露的多部門調查形成強烈對比。</p><h3>一、總經與大盤：Fed 升息至 4.00%–4.25%，2027 點陣圖上調至 4.6%</h3><ul><li><strong>12/09 FOMC 決議</strong>：聯準會以 12–0 一致投票升息 1 碼至 <strong>4.00%–4.25%</strong>；最新點陣圖將 2027 年底利率中值由 4.1% 大幅上調至 <strong>4.6%</strong>（意味 2027 年再升息兩碼，僅 1 位官員預估明年降息，降息時點推遲至 2028 年），並將 2027 核心通膨預估升至 2.7%。</li><li><strong>12/10 市場反應</strong>：11 月核心 CPI 月增 +0.2% 仍具黏性，標普 500 單日重挫 <strong>-2.87%</strong>（收 ~7,049）、那斯達克跌 <strong>-3.03%</strong>（收 23,334）、道瓊跌 <strong>-3.13%</strong> 失守五萬點，美元轉強、金價回落至 $3,663。</li></ul><h3>二、半導體關鍵事件：AVGO 強勢兌現 vs. NVDA 合規紅燈</h3><ul><li><strong>AVGO（12/09 盤後 Q4 FY26 財報）</strong>：營收 <strong>$354 億</strong>（年增 97%）、AI 半導體營收 <strong>$223 億</strong>（年增 245%）、自由現金流 <strong>$133 億</strong>（FCF 率 38%），季配息調升 11% 至 $0.72；Q1 FY27 營收指引上看 <strong>$387 億</strong>（AI 半導體 $260 億、Non-GAAP 營益率 66%），2027 全年 AI 展望更上看 $1,250 億。</li><li><strong>NVDA（12/09 補交 Q3 FY27 10-Q）</strong>：在展延截止日如期補交，財報數字未變，但首度揭露正審查台灣部分受管制產品出貨的出口合規性，警告潛在罰款<strong>「具合理可能性且可能重大」</strong>；同時證實 SEC、司法部（DOJ）、商務部及多州機構正就新加坡客戶 Megaspeed、出口合規及黃仁勳個人關係進行調查，並重申先前內控評估不再可信賴、存在重編風險。</li></ul>"
+    "reports/weekly-20261216.html": {
+      "path": "reports/weekly-20261216.html",
+      "label": "📊 12/16 週報：批發通膨壓盤（S&P 6,893）、ORCL 雲端暴衝 +146% 與 NVDA 創年內新低",
+      "date": "2026-12-16",
+      "title": "2026/12/16 美股觀察清單更新：通膨黏性壓抑大盤，AI 內部出現劇烈分化",
+      "disclaimer": "條件式研究整理，非買進或賣出指令；全數 59 檔最新價量、月線壓力與趨勢規則由雲端排程依 Massive 日線自動重算。",
+      "html": "<p>美東 <strong>2026-12-15</strong> 收盤，批發物價通膨（PPI）數據再度顯示黏性，10 年期美債殖利率升至 <strong>4.84%</strong>，標普 500 下跌 1.30% 收 <strong>6,893</strong>、那斯達克跌 0.87% 收 <strong>23,106</strong>、道瓊跌 1.62% 收 47,714（抹去今年漲幅）。但在指數承壓下，AI 供應鏈出現明顯的強弱分化。</p><h3>重點標的最新事件與價量變化（12/14–12/15）</h3><ul><li><strong>ORCL（12/14 盤後 Q2 FY27 財報）</strong>：總營收 <strong>$221 億</strong>（+38% YoY，優於指引近 $10 億）、雲端基礎設施（IaaS）年增 <strong>146%</strong> 達 $100 億、RPO 衝上 <strong>$6,380 億</strong>（單季新簽 $420 億合約含 Google 與 Meta，GPU 利用率達 98%）。惟因尚未收齊預付款加上 FY27 CapEx 約 $700 億，Q2 FCF 為負 $244 億（管理層預估 2H FY27 FCF 約負 $50 億，FY28 轉正）。</li><li><strong>NVDA（12/15 創年內新低）</strong>：受 12/09 補交 10-Q 揭露的多部門出口與內控調查餘波壓抑，12/15 續跌 <strong>-3.56%</strong> 至 <strong>$119.22</strong> 創年內新低。</li><li><strong>AVGO / AMD / MRVL / COHR 逆勢抗跌</strong>：12/15 大盤走弱下，<strong>AMD +1.78%</strong>（$415.79）、<strong>MRVL +1.12%</strong>、<strong>AVGO +0.53%</strong>（$349.95）逆勢收紅；<strong>COHR</strong> 守住 $250 上方（12/14 收 $252.12，12/15 微跌 -0.37%）。</li><li><strong>AAPL</strong>：12/15 收跌 -1.50% 至 <strong>$327.68</strong>，回測 200 日均線支撐。</li></ul>"
     },
     "reports/changelog.html": {
       "path": "reports/changelog.html",
       "label": "📋 網站更新歷程（Changelog）",
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "title": "watchlist-v2 網站更新歷程（新增與修改紀錄）",
       "disclaimer": "記錄看板功能、標的增刪、條件研究備註與雲端自動化流程的歷次異動。",
-      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板自改版上線以來的標的增刪、規則修正與系統更新紀錄（由新到舊排序）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目 / 標的</th><th>更新內容說明</th></tr></thead><tbody><tr><td>2026-12-13 12:38</td><td>全數報價＋分析更新</td><td>全數 59 檔 / 12/13 週報</td><td>觸發雲端重算全數 59 檔至美東 12/11 收盤最新報價、月線壓力與均線狀態；更新 <strong>12/09 FOMC</strong>（升息至 4.00%–4.25%、2027 點陣圖 4.6%）、<strong>AVGO</strong> Q4 財報（AI 營收 +245%）、<strong>NVDA</strong> 12/09 補交 10-Q 調查揭露、<strong>SPY</strong> 12/10 CPI 回檔與《12/13 週報》。</td></tr><tr><td>2026-12-06 12:06</td><td>報價＋分析更新</td><td>全數標的 / 12/06 週報</td><td>更新 NVDA 延遲 10-Q、MRVL、CRWD/ZS、SNOW、CRM 與 11 月非農分析。</td></tr><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY（標普 500 ETF）</td><td>新增 <strong>SPY</strong>（追蹤 S&amp;P 500 指數），歸入「價值股（大盤指數基準）」。</td></tr><tr><td>2026-11-29 15:10</td><td>新增 / 修正</td><td>更新歷程 &amp; COHR</td><td>新增「網站更新歷程」；補齊 <strong>COHR</strong> 分類與檢核節點。</td></tr><tr><td>2026-11-29 14:00</td><td>刪除</td><td>ARM</td><td>依指令從觀察清單移除 <strong>ARM</strong>。</td></tr><tr><td>2026-11-29 13:50</td><td>新增</td><td>SNDK（Sandisk）</td><td>新增 <strong>SNDK</strong> 至「AI 晶片」（AI 儲存／記憶體）。</td></tr><tr><td>2026-11-27</td><td>新增</td><td>QCOM（Qualcomm）</td><td>新增 <strong>QCOM</strong> 至「AI 晶片」，並完成純靜態網頁改版與純雲端自動部署。</td></tr></tbody></table>"
+      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板自改版上線以來的標的增刪、規則修正與系統更新紀錄（由新到舊排序）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目 / 標的</th><th>更新內容說明</th></tr></thead><tbody><tr><td>2026-12-16 10:32</td><td>價格＋判斷更新</td><td>全數 59 檔 / 12/16 更新</td><td>觸發雲端重算全數 59 檔至美東 12/15 收盤最新價格、月線壓力與統一趨勢規則；更新 <strong>ORCL</strong> Q2 FY27 財報（IaaS +146%、RPO $6,380 億、FCF 負 $244 億）、<strong>NVDA</strong> 創年內新低（$119.22）、<strong>AVGO／AMD／MRVL／COHR</strong> 抗跌表現、<strong>AAPL</strong>（$327.68）與 <strong>SPY</strong>（SPX 6,893）。</td></tr><tr><td>2026-12-13 12:38</td><td>全數報價＋分析更新</td><td>全數 59 檔 / 12/13 週報</td><td>更新 12/09 FOMC（升息至 4.00%–4.25%、2027 點陣圖 4.6%）、AVGO Q4 財報、NVDA 補交 10-Q 與 11 月 CPI 回檔。</td></tr><tr><td>2026-12-06 12:06</td><td>報價＋分析更新</td><td>全數標的 / 12/06 週報</td><td>更新 NVDA 延遲 10-Q、MRVL、CRWD/ZS、SNOW、CRM 與 11 月非農分析。</td></tr><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY（標普 500 ETF）</td><td>新增 <strong>SPY</strong>，歸入「價值股（大盤指數基準）」。</td></tr><tr><td>2026-11-29 15:10</td><td>新增 / 修正</td><td>更新歷程 &amp; COHR</td><td>新增「網站更新歷程」；補齊 COHR 分類與檢核節點。</td></tr><tr><td>2026-11-29 14:00</td><td>刪除</td><td>ARM</td><td>依指令移除 <strong>ARM</strong>。</td></tr><tr><td>2026-11-29 13:50</td><td>新增</td><td>SNDK（Sandisk）</td><td>新增 <strong>SNDK</strong> 至「AI 晶片」。</td></tr></tbody></table>"
     }
   },
   "stocks": [
     {
-      "ticker": "AVGO",
+      "ticker": "ORCL",
       "cat": "chip",
-      "asOf": "2026-12-13 台北",
-      "gm": "Q1 FY27 Non-GAAP 營益率指引 66%（FCF 率 38%）",
-      "reasonLine": "【事】12/09 盤後公布 Q4 FY26 營收 $354 億（+97% YoY）、AI 半導體 $223 億（+245% YoY）、FCF $133 億，並給出 Q1 FY27 $387 億（AI $260 億）強勁指引，驗證客製化 AI ASIC 需求持續加速；仍須對照雲端最新日線是否站穩 SMA20／SMA50。",
-      "note": "【事】Q4 FY26（截至 11/01）：營收 $354.42 億（+97% YoY），Non-GAAP EPS $3.91（+101% YoY），營運現金流 $142.89 億、FCF $133.44 億（38% 營收），季股息上調 11% 至 $0.72。【事】Q1 FY27 指引營收 $387 億（+100% YoY）、AI 半導體 $260 億、Non-GAAP 營益率 66%；市場關注 FY27 全年 AI 營收上看 $1,250 億。"
+      "asOf": "2026-12-16 台北",
+      "reasonLine": "【事】12/14 盤後公布 Q2 FY27 總營收 $221 億（+38% YoY）、IaaS 暴衝 +146% 至 $100 億、RPO 達 $6,380 億（單季新簽 $420 億）；惟 Q2 FCF 為負 $244 億且 2H FY27 仍預估負 $50 億，短線在強勁積壓訂單與負自由現金流之間拉鋸。",
+      "note": "【事】Q2 FY27（12/14 盤後）：營收 $221 億（+38% YoY，優於指引近 $10 億），雲端總營收 $143 億（+80% YoY），IaaS $100 億（+146% YoY），Non-GAAP EPS $2.04（+33% YoY），Non-GAAP 營益率 42%。【事】RPO 年增 $1,150 億至 $6,380 億，GPU 利用率達 98%，德州 Abilene GW 級 AI 資料中心提前完工；重申 FY27 營收 >$900 億、EPS >$8.10、CapEx 約 $700 億。2H FY27 FCF 預估約負 $50 億（FY28 轉正）。"
     },
     {
       "ticker": "NVDA",
       "cat": "chip",
-      "asOf": "2026-12-13 台北",
-      "reasonLine": "【事】12/09 如期補交 Q3 FY27 10-Q（數字未重編），但首度揭露台灣部分受管制產品出貨面臨「可能重大」出口罰款風險，且 SEC、DOJ、商務部與多州正針對 Megaspeed、出口合規及高層關係展開調查，重申先前內控意見不再可信賴。維持不建議。",
-      "note": "【事】2026-12-09 補交 Q3 FY27 Form 10-Q：保留原財務數字，但新增多項重大風險揭露：（1）正檢視台灣特定客戶之受管制產品交付是否符合美國出口法規，罰款具「合理可能性且可能重大」，目前無法估計金額；（2）證實 SEC、司法部（DOJ）、商務部及多州主管機關正調查新加坡客戶 Megaspeed、出口合規、黃仁勳個人關係與董事會決策；（3）重申揭露控制「無效」，投資人不得再信賴 FY26 10-K 內控評估與 PwC 內控審計意見，並提示潛在財報重編風險（GlobeNewswire 12/11）。",
-      "risks": "【事】多部門聯邦調查（SEC／DOJ／商務部）、潛在重大出口管制罰款與內控重大缺失（含重編風險），在調查明朗前持續壓抑機構評價。"
+      "asOf": "2026-12-16 台北",
+      "note": "【事／媒】12/15 續跌 -3.56% 收 $119.22 創年內新低，持續消化 12/09 補交 10-Q 所揭露之台灣出貨合規罰款風險、多部門聯邦調查（SEC／DOJ／商務部）與內控重大缺失；維持不建議。"
+    },
+    {
+      "ticker": "AVGO",
+      "cat": "chip",
+      "asOf": "2026-12-16 台北",
+      "note": "【媒】12/15 大盤因通膨走弱下仍逆勢上漲 +0.53% 收 $349.95，展現 Q4 AI 營收 +245% 財報後的相對抗跌力，對照雲端重算是否站穩 SMA20／SMA50。"
+    },
+    {
+      "ticker": "AMD",
+      "cat": "chip",
+      "asOf": "2026-12-16 台北",
+      "note": "【媒】12/15 逆勢上漲 +1.78% 收 $415.79，相較 NVDA 出現資金分化。"
+    },
+    {
+      "ticker": "COHR",
+      "cat": "chip",
+      "asOf": "2026-12-16 台北",
+      "note": "【媒】12/07 回測 $227 一帶後快速止穩並重回 $250 上方（12/14 收 $252.12，12/15 微跌 -0.37%），延續底部墊高（Higher Lows）結構，後續對照雲端重算之 SMA50／$246.90 與 FY27 Q2 財報檢核。"
+    },
+    {
+      "ticker": "AAPL",
+      "cat": "chip",
+      "asOf": "2026-12-16 台北",
+      "note": "【媒】12/15 收跌 -1.50% 至 $327.68，貼近 200 日均線支撐（~$325）；基本面持續追蹤 HomeView 需求與 iPhone Duo 摺疊機維修零件改善進度。"
     },
     {
       "ticker": "SPY",
       "cat": "value",
-      "asOf": "2026-12-13 台北",
-      "note": "【事／媒】12/09 FOMC 一致決議升息 1 碼至 4.00%–4.25%，點陣圖將 2027 年底利率中值由 4.1% 上調至 4.6%（預期 2027 再升兩碼、2028 才降息）；12/10 公布 11 月核心 CPI 月增 +0.2%，標普 500 單日重挫 -2.87%（收 ~7,049），後續關注 2027/01/13 CPI 與 01/27 FOMC。"
+      "asOf": "2026-12-16 台北",
+      "note": "【媒】12/15 受批發物價通膨黏性與 10 年期美債殖利率升至 4.84% 影響，標普 500 跌 -1.30% 收 6,893、那斯達克跌 -0.87% 收 23,106、道瓊跌 -1.62% 抹去今年漲幅；關注明日 12/17 盤後 Micron（MU）財報與 12/18 日本央行（BoJ）決議。"
     }
   ]
 }
