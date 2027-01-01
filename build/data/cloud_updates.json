@@ -1,66 +1,2279 @@
 {
-  "updated_at_taipei": "2026-12-16 10:32",
+  "updated_at_taipei": "2027-01-01 13:48",
   "reports": {
-    "reports/weekly-20261216.html": {
-      "path": "reports/weekly-20261216.html",
-      "label": "📊 12/16 週報：批發通膨壓盤（S&P 6,893）、ORCL 雲端暴衝 +146% 與 NVDA 創年內新低",
-      "date": "2026-12-16",
-      "title": "2026/12/16 美股觀察清單更新：通膨黏性壓抑大盤，AI 內部出現劇烈分化",
-      "disclaimer": "條件式研究整理，非買進或賣出指令；全數 59 檔最新價量、月線壓力與趨勢規則由雲端排程依 Massive 日線自動重算。",
-      "html": "<p>美東 <strong>2026-12-15</strong> 收盤，批發物價通膨（PPI）數據再度顯示黏性，10 年期美債殖利率升至 <strong>4.84%</strong>，標普 500 下跌 1.30% 收 <strong>6,893</strong>、那斯達克跌 0.87% 收 <strong>23,106</strong>、道瓊跌 1.62% 收 47,714（抹去今年漲幅）。但在指數承壓下，AI 供應鏈出現明顯的強弱分化。</p><h3>重點標的最新事件與價量變化（12/14–12/15）</h3><ul><li><strong>ORCL（12/14 盤後 Q2 FY27 財報）</strong>：總營收 <strong>$221 億</strong>（+38% YoY，優於指引近 $10 億）、雲端基礎設施（IaaS）年增 <strong>146%</strong> 達 $100 億、RPO 衝上 <strong>$6,380 億</strong>（單季新簽 $420 億合約含 Google 與 Meta，GPU 利用率達 98%）。惟因尚未收齊預付款加上 FY27 CapEx 約 $700 億，Q2 FCF 為負 $244 億（管理層預估 2H FY27 FCF 約負 $50 億，FY28 轉正）。</li><li><strong>NVDA（12/15 創年內新低）</strong>：受 12/09 補交 10-Q 揭露的多部門出口與內控調查餘波壓抑，12/15 續跌 <strong>-3.56%</strong> 至 <strong>$119.22</strong> 創年內新低。</li><li><strong>AVGO / AMD / MRVL / COHR 逆勢抗跌</strong>：12/15 大盤走弱下，<strong>AMD +1.78%</strong>（$415.79）、<strong>MRVL +1.12%</strong>、<strong>AVGO +0.53%</strong>（$349.95）逆勢收紅；<strong>COHR</strong> 守住 $250 上方（12/14 收 $252.12，12/15 微跌 -0.37%）。</li><li><strong>AAPL</strong>：12/15 收跌 -1.50% 至 <strong>$327.68</strong>，回測 200 日均線支撐。</li></ul>"
+    "reports/weekly-20270101.html": {
+      "path": "reports/weekly-20270101.html",
+      "label": "📊 2026 封關總整理（2027/01/01）：利率高原 4.5–4.75%、資安大贏家與全數 59 檔判讀",
+      "date": "2027-01-01",
+      "title": "2026 年終封關暨 2027 開年觀察清單總報告",
+      "disclaimer": "條件式研究整理，非買進或賣出指令；全數 59 檔收盤價與均線皆取自美東 2026-12-31 封關數據。",
+      "html": "<p>美東 <strong>2026-12-31</strong> 封關：標普 500 收 <strong>7,331.44</strong>（-61.96 點，約 86% 成分股收跌）、那斯達克 24,729.82、道瓊 49,962.51、<strong>10Y 美債殖利率 5.07%</strong>，銅關稅於 2027/01/01 生效。</p><h3>一、總經與利率（12/30 Fed 會議紀要）</h3><ul><li>11 月 PCE 年增 <strong>3.8%</strong>、核心 PCE <strong>3.4%</strong>；Fed 紀要顯示多數官員認為 2027 年仍須進一步升息。</li><li>CME FedWatch 定價 <strong>2027/01/27</strong> 升息 1 碼機率達 <strong>85%</strong>（Kalshi <strong>90%</strong>），2027/03 升至 4.50–4.75% 機率 64.1%。</li></ul><h3>二、觀察清單結構（59 檔封關統計）</h3><ul><li><strong>站穩雙均線（多頭 20&amp;50）</strong>：共 <strong>24 檔</strong>（較 12/16 的 16 檔增加），其中 <strong>META（$703.13, b=1.06×, Fwd 18.7×）</strong>、<strong>AVGO（$386.85, Fwd 18.1×）</strong>、<strong>AMZN（$270.02）</strong>、<strong>IBM（$279.22, Fwd 17.8×）</strong>、<strong>LMT（$628.87, Fwd 17.9×）</strong>、<strong>GD（$380.81, Fwd 18.9×）</strong> 估值與趨勢最均衡。</li><li><strong>2026 最大贏家族群 — AI 資安</strong>：OKTA（+187.9%）、PANW（+179.1%）、FTNT（+169.1%）、S（+161.9%）、CRWD（+130.0%）、NET（+108.2%）全數站穩多頭均線，但短線乖離與估值偏高。</li><li><strong>主要弱勢／風險標的</strong>：<strong>NVDA</strong>（$134.85, -27.7% YTD，仍受 10-Q 調查與對中出口法案壓抑）、<strong>CRM</strong>（$152.53, -42.4% YTD）、<strong>ORCL</strong>（$111.04, -43.0% YTD）、<strong>SNDK</strong>（$83.77, 距 50 日線 -21.5%）。</li></ul>"
     },
     "reports/changelog.html": {
       "path": "reports/changelog.html",
       "label": "📋 網站更新歷程（Changelog）",
-      "date": "2026-12-16",
+      "date": "2027-01-01",
       "title": "watchlist-v2 網站更新歷程（新增與修改紀錄）",
       "disclaimer": "記錄看板功能、標的增刪、條件研究備註與雲端自動化流程的歷次異動。",
-      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板自改版上線以來的標的增刪、規則修正與系統更新紀錄（由新到舊排序）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目 / 標的</th><th>更新內容說明</th></tr></thead><tbody><tr><td>2026-12-16 10:32</td><td>價格＋判斷更新</td><td>全數 59 檔 / 12/16 更新</td><td>觸發雲端重算全數 59 檔至美東 12/15 收盤最新價格、月線壓力與統一趨勢規則；更新 <strong>ORCL</strong> Q2 FY27 財報（IaaS +146%、RPO $6,380 億、FCF 負 $244 億）、<strong>NVDA</strong> 創年內新低（$119.22）、<strong>AVGO／AMD／MRVL／COHR</strong> 抗跌表現、<strong>AAPL</strong>（$327.68）與 <strong>SPY</strong>（SPX 6,893）。</td></tr><tr><td>2026-12-13 12:38</td><td>全數報價＋分析更新</td><td>全數 59 檔 / 12/13 週報</td><td>更新 12/09 FOMC（升息至 4.00%–4.25%、2027 點陣圖 4.6%）、AVGO Q4 財報、NVDA 補交 10-Q 與 11 月 CPI 回檔。</td></tr><tr><td>2026-12-06 12:06</td><td>報價＋分析更新</td><td>全數標的 / 12/06 週報</td><td>更新 NVDA 延遲 10-Q、MRVL、CRWD/ZS、SNOW、CRM 與 11 月非農分析。</td></tr><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY（標普 500 ETF）</td><td>新增 <strong>SPY</strong>，歸入「價值股（大盤指數基準）」。</td></tr><tr><td>2026-11-29 15:10</td><td>新增 / 修正</td><td>更新歷程 &amp; COHR</td><td>新增「網站更新歷程」；補齊 COHR 分類與檢核節點。</td></tr><tr><td>2026-11-29 14:00</td><td>刪除</td><td>ARM</td><td>依指令移除 <strong>ARM</strong>。</td></tr><tr><td>2026-11-29 13:50</td><td>新增</td><td>SNDK（Sandisk）</td><td>新增 <strong>SNDK</strong> 至「AI 晶片」。</td></tr></tbody></table>"
+      "html": "<p>本頁彙整 <strong>watchlist-v2</strong> 看板歷次異動（由新到舊）：</p><table><thead><tr><th>日期時間（台北）</th><th>類型</th><th>項目</th><th>說明</th></tr></thead><tbody><tr><td>2027-01-01 13:48</td><td>年終全數更新</td><td>59 檔封關＋2026 總報告</td><td>更新全數 59 檔至美東 2026-12-31 封關價量、月線壓力、SMA50／200、統一規則狀態與 12/30 Fed 會議紀要（1/27 升息機率 85–90%）。</td></tr><tr><td>2026-12-16 10:32</td><td>價格＋判斷更新</td><td>59 檔 / 12/16 更新</td><td>更新 ORCL 財報、NVDA 創年內新低、PPI 通膨壓盤。</td></tr><tr><td>2026-12-13 12:38</td><td>週報＋更新</td><td>59 檔 / 12/13 週報</td><td>更新 12/09 FOMC 點陣圖 4.6%、AVGO 財報、NVDA 10-Q。</td></tr><tr><td>2026-12-06 12:06</td><td>週報＋更新</td><td>59 檔 / 12/06 週報</td><td>更新非農 -6,000、CRWD/ZS 併購、MRVL/SNOW/CRM 財報。</td></tr><tr><td>2026-12-01 21:57</td><td>新增</td><td>SPY</td><td>新增標普 500 ETF（SPY）。</td></tr><tr><td>2026-11-29</td><td>增刪／修正</td><td>SNDK、ARM、COHR</td><td>新增 SNDK、移除 ARM、補齊 COHR 分類與檢核節點。</td></tr></tbody></table>"
     }
   },
   "stocks": [
     {
-      "ticker": "ORCL",
-      "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "reasonLine": "【事】12/14 盤後公布 Q2 FY27 總營收 $221 億（+38% YoY）、IaaS 暴衝 +146% 至 $100 億、RPO 達 $6,380 億（單季新簽 $420 億）；惟 Q2 FCF 為負 $244 億且 2H FY27 仍預估負 $50 億，短線在強勁積壓訂單與負自由現金流之間拉鋸。",
-      "note": "【事】Q2 FY27（12/14 盤後）：營收 $221 億（+38% YoY，優於指引近 $10 億），雲端總營收 $143 億（+80% YoY），IaaS $100 億（+146% YoY），Non-GAAP EPS $2.04（+33% YoY），Non-GAAP 營益率 42%。【事】RPO 年增 $1,150 億至 $6,380 億，GPU 利用率達 98%，德州 Abilene GW 級 AI 資料中心提前完工；重申 FY27 營收 >$900 億、EPS >$8.10、CapEx 約 $700 億。2H FY27 FCF 預估約負 $50 億（FY28 轉正）。"
-    },
-    {
       "ticker": "NVDA",
       "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "note": "【事／媒】12/15 續跌 -3.56% 收 $119.22 創年內新低，持續消化 12/09 補交 10-Q 所揭露之台灣出貨合規罰款風險、多部門聯邦調查（SEC／DOJ／商務部）與內控重大缺失；維持不建議。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 134.85,
+      "date": "2026-12-31",
+      "regClose": 134.85,
+      "regChangePct": -1.33,
+      "sma20": 134.68,
+      "sma60": 160.98,
+      "smaPct": 0.13,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "治理/合規調查風險",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $134.85（vs 50日線 -16.2%），10-Q 調查與對中出口法案風險未除",
+      "px": {
+        "date": "2026-12-31",
+        "close": 134.85,
+        "sma20": 134.68,
+        "sma50": 160.98,
+        "sma200": 197.19,
+        "pctVsSma20": 0.13,
+        "pctVsSma50": -16.23,
+        "pctVsSma200": -31.62,
+        "volRatio": 0.56,
+        "low20": 118.25,
+        "high20": 153.43,
+        "change1dPct": -1.33
+      },
+      "note": "【事／媒】12/31 收 $134.85（2026 年 -27.69%），仍壓在 SMA50 下方 -16.2%；12/09 補交 10-Q 揭露台灣出貨合規罰款風險、多部門調查（SEC/DOJ/商務部）與內控重大缺失，且 12/22 國會通過加強對中 AI 晶片出口法案送交白宮。維持不建議。"
     },
     {
-      "ticker": "AVGO",
+      "ticker": "TSM",
       "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "note": "【媒】12/15 大盤因通膨走弱下仍逆勢上漲 +0.53% 收 $349.95，展現 Q4 AI 營收 +245% 財報後的相對抗跌力，對照雲端重算是否站穩 SMA20／SMA50。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 339.09,
+      "date": "2026-12-31",
+      "regClose": 339.09,
+      "regChangePct": -0.67,
+      "sma20": 343.49,
+      "sma60": 369.82,
+      "smaPct": -1.28,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $339.09（低於 50日線 -8.3%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 339.09,
+        "sma20": 343.49,
+        "sma50": 369.82,
+        "sma200": 401.97,
+        "pctVsSma20": -1.28,
+        "pctVsSma50": -8.31,
+        "pctVsSma200": -15.64,
+        "volRatio": 0.62,
+        "low20": 317.3,
+        "high20": 381.87,
+        "change1dPct": -0.67
+      },
+      "note": "【事】12/31 收 $339.09（2026 年 +11.58%），Fwd P/E 16.3× 具估值優勢，但短線仍壓在 SMA20（-1.3%）／SMA50（-8.3%）下方，待 2027/01 法說檢核。"
     },
     {
-      "ticker": "AMD",
+      "ticker": "MRVL",
       "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "note": "【媒】12/15 逆勢上漲 +1.78% 收 $415.79，相較 NVDA 出現資金分化。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 155.54,
+      "date": "2026-12-31",
+      "regClose": 155.54,
+      "regChangePct": -1.53,
+      "sma20": 157.96,
+      "sma60": 165.54,
+      "smaPct": -1.53,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $155.54（低於 50日線 -6.0%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 155.54,
+        "sma20": 157.96,
+        "sma50": 165.54,
+        "sma200": 198.22,
+        "pctVsSma20": -1.53,
+        "pctVsSma50": -6.04,
+        "pctVsSma200": -21.53,
+        "volRatio": 0.55,
+        "low20": 138.97,
+        "high20": 176.92,
+        "change1dPct": -1.53
+      }
+    },
+    {
+      "ticker": "INTC",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 55.52,
+      "date": "2026-12-31",
+      "regClose": 55.52,
+      "regChangePct": -1.86,
+      "sma20": 56.57,
+      "sma60": 62.07,
+      "smaPct": -1.86,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $55.52（低於 50日線 -10.6%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 55.52,
+        "sma20": 56.57,
+        "sma50": 62.07,
+        "sma200": 89.04,
+        "pctVsSma20": -1.86,
+        "pctVsSma50": -10.55,
+        "pctVsSma200": -37.65,
+        "volRatio": 0.67,
+        "low20": 51.28,
+        "high20": 63.92,
+        "change1dPct": -1.86
+      }
     },
     {
       "ticker": "COHR",
       "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "note": "【媒】12/07 回測 $227 一帶後快速止穩並重回 $250 上方（12/14 收 $252.12，12/15 微跌 -0.37%），延續底部墊高（Higher Lows）結構，後續對照雲端重算之 SMA50／$246.90 與 FY27 Q2 財報檢核。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 239.46,
+      "date": "2026-12-31",
+      "regClose": 239.46,
+      "regChangePct": -2.07,
+      "sma20": 254.95,
+      "sma60": 232.37,
+      "smaPct": -6.08,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "回測月線・守 50 日線",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $239.46（跌破月線 $254.95，仍守 50日線 $232.37）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 239.46,
+        "sma20": 254.95,
+        "sma50": 232.37,
+        "sma200": 296.81,
+        "pctVsSma20": -6.08,
+        "pctVsSma50": 3.05,
+        "pctVsSma200": -19.32,
+        "volRatio": 0.54,
+        "low20": 218.67,
+        "high20": 295.19,
+        "change1dPct": -2.07
+      },
+      "note": "【媒】12/31 收 $239.46（2026 年 +29.74%），高點回檔後跌破 SMA20（-6.1%）但仍守 SMA50（+3.0%），轉入整理；留意潛在中國磷化銦（InP）／稀土反制尾端風險，下一關鍵檢核為 2027/02 上旬 FY27 Q2 財報。"
+    },
+    {
+      "ticker": "GOOG",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 277.68,
+      "date": "2026-12-31",
+      "regClose": 277.68,
+      "regChangePct": -0.26,
+      "sma20": 277.66,
+      "sma60": 284.88,
+      "smaPct": 0.01,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $277.68（低於 50日線 -2.5%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 277.68,
+        "sma20": 277.66,
+        "sma50": 284.88,
+        "sma200": 330.86,
+        "pctVsSma20": 0.01,
+        "pctVsSma50": -2.53,
+        "pctVsSma200": -16.07,
+        "volRatio": 0.74,
+        "low20": 255.82,
+        "high20": 296.38,
+        "change1dPct": -0.26
+      },
+      "note": "【媒】12/31 收 $277.68（2026 年 -11.51%），12/18 推出低成本寫碼模型 Gemini Helium；技術面貼近月線（+0.0%）但仍低於 SMA50（-2.5%）。"
     },
     {
       "ticker": "AAPL",
       "cat": "chip",
-      "asOf": "2026-12-16 台北",
-      "note": "【媒】12/15 收跌 -1.50% 至 $327.68，貼近 200 日均線支撐（~$325）；基本面持續追蹤 HomeView 需求與 iPhone Duo 摺疊機維修零件改善進度。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 337.33,
+      "date": "2026-12-31",
+      "regClose": 337.33,
+      "regChangePct": -0.78,
+      "sma20": 340.91,
+      "sma60": 345.62,
+      "smaPct": -1.05,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $337.33（低於 50日線 -2.4%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 337.33,
+        "sma20": 340.91,
+        "sma50": 345.62,
+        "sma200": 314.07,
+        "pctVsSma20": -1.05,
+        "pctVsSma50": -2.4,
+        "pctVsSma200": 7.41,
+        "volRatio": 0.65,
+        "low20": 323.2,
+        "high20": 354.7,
+        "change1dPct": -0.78
+      }
+    },
+    {
+      "ticker": "SPCX",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 152.34,
+      "date": "2026-12-31",
+      "regClose": 152.34,
+      "regChangePct": 0.89,
+      "sma20": 146.52,
+      "sma60": 142.02,
+      "smaPct": 3.97,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $152.34（vs20 +4.0% / vs50 +7.3%，2026 YTD —）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 152.34,
+        "sma20": 146.52,
+        "sma50": 142.02,
+        "sma200": null,
+        "pctVsSma20": 3.97,
+        "pctVsSma50": 7.27,
+        "pctVsSma200": null,
+        "volRatio": 0.5,
+        "low20": 126.88,
+        "high20": 159.9,
+        "change1dPct": 0.89
+      }
+    },
+    {
+      "ticker": "AMD",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 466.37,
+      "date": "2026-12-31",
+      "regClose": 466.37,
+      "regChangePct": -1.41,
+      "sma20": 460.17,
+      "sma60": 480.18,
+      "smaPct": 1.35,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $466.37（低於 50日線 -2.9%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 466.37,
+        "sma20": 460.17,
+        "sma50": 480.18,
+        "sma200": 463.66,
+        "pctVsSma20": 1.35,
+        "pctVsSma50": -2.88,
+        "pctVsSma200": 0.58,
+        "volRatio": 0.69,
+        "low20": 402.69,
+        "high20": 515.64,
+        "change1dPct": -1.41
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 386.85,
+      "date": "2026-12-31",
+      "regClose": 386.85,
+      "regChangePct": -1.74,
+      "sma20": 364.08,
+      "sma60": 342.93,
+      "smaPct": 6.25,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $386.85（vs20 +6.2% / vs50 +12.8%，2026 YTD +11.8%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 386.85,
+        "sma20": 364.08,
+        "sma50": 342.93,
+        "sma200": 370.77,
+        "pctVsSma20": 6.25,
+        "pctVsSma50": 12.81,
+        "pctVsSma200": 4.34,
+        "volRatio": 0.44,
+        "low20": 300.75,
+        "high20": 405.65,
+        "change1dPct": -1.74
+      },
+      "note": "【事】12/31 收 $386.85（2026 年漲 +11.77%），Q4 AI 半導體 +245% 財報後穩居 SMA20（+6.2%）／SMA50（+12.8%）／SMA200（+4.3%）之上，Fwd P/E 18.1×，AI 晶片趨勢最強；惟 12/31 縮量（b=0.44×）。"
+    },
+    {
+      "ticker": "LITE",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 605.44,
+      "date": "2026-12-31",
+      "regClose": 605.44,
+      "regChangePct": -2.41,
+      "sma20": 613.78,
+      "sma60": 629.56,
+      "smaPct": -1.36,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $605.44（低於 50日線 -3.8%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 605.44,
+        "sma20": 613.78,
+        "sma50": 629.56,
+        "sma200": 809.93,
+        "pctVsSma20": -1.36,
+        "pctVsSma50": -3.83,
+        "pctVsSma200": -25.25,
+        "volRatio": 0.77,
+        "low20": 524.03,
+        "high20": 705.3,
+        "change1dPct": -2.41
+      }
+    },
+    {
+      "ticker": "SOXX",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 135.67,
+      "date": "2026-12-31",
+      "regClose": 135.67,
+      "regChangePct": -1.56,
+      "sma20": 138.35,
+      "sma60": 144.21,
+      "smaPct": -1.94,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $135.67（低於 50日線 -5.9%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 135.67,
+        "sma20": 138.35,
+        "sma50": 144.21,
+        "sma200": 163.93,
+        "pctVsSma20": -1.94,
+        "pctVsSma50": -5.92,
+        "pctVsSma200": -17.24,
+        "volRatio": 0.57,
+        "low20": 128.34,
+        "high20": 149.05,
+        "change1dPct": -1.56
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 457.31,
+      "date": "2026-12-31",
+      "regClose": 457.31,
+      "regChangePct": -1.05,
+      "sma20": 452.28,
+      "sma60": 489.88,
+      "smaPct": 1.11,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $457.31（低於 50日線 -6.7%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 457.31,
+        "sma20": 452.28,
+        "sma50": 489.88,
+        "sma200": 451.71,
+        "pctVsSma20": 1.11,
+        "pctVsSma50": -6.65,
+        "pctVsSma200": 1.24,
+        "volRatio": 0.59,
+        "low20": 418.67,
+        "high20": 478.22,
+        "change1dPct": -1.05
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 270.02,
+      "date": "2026-12-31",
+      "regClose": 270.02,
+      "regChangePct": -0.67,
+      "sma20": 262.29,
+      "sma60": 258.9,
+      "smaPct": 2.95,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $270.02（vs20 +3.0% / vs50 +4.3%，2026 YTD +17.0%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 270.02,
+        "sma20": 262.29,
+        "sma50": 258.9,
+        "sma200": 252.12,
+        "pctVsSma20": 2.95,
+        "pctVsSma50": 4.3,
+        "pctVsSma200": 7.1,
+        "volRatio": 0.67,
+        "low20": 245.56,
+        "high20": 275.6,
+        "change1dPct": -0.67
+      },
+      "note": "【事】12/31 收 $270.02（2026 年漲 +16.98%），穩守 20/50/200 三條均線（+3.0% / +4.3% / +7.1%），位階適中。"
+    },
+    {
+      "ticker": "META",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 703.13,
+      "date": "2026-12-31",
+      "regClose": 703.13,
+      "regChangePct": -0.29,
+      "sma20": 687.22,
+      "sma60": 649.17,
+      "smaPct": 2.31,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "三均線多頭・帶量",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $703.13（vs20 +2.3% / vs50 +8.3%，2026 YTD +6.5%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 703.13,
+        "sma20": 687.22,
+        "sma50": 649.17,
+        "sma200": 631.45,
+        "pctVsSma20": 2.31,
+        "pctVsSma50": 8.31,
+        "pctVsSma200": 11.35,
+        "volRatio": 1.06,
+        "low20": 622.45,
+        "high20": 744.64,
+        "change1dPct": -0.29
+      },
+      "note": "【事】12/31 收 $703.13（2026 年漲 +6.52%），為大型科技中少數同時站穩 SMA20（+2.3%）／SMA50（+8.3%）／SMA200（+11.4%）且量比達 1.06× 的標的，Fwd P/E 18.7×。"
+    },
+    {
+      "ticker": "ORCL",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 111.04,
+      "date": "2026-12-31",
+      "regClose": 111.04,
+      "regChangePct": -2.1,
+      "sma20": 109.23,
+      "sma60": 115.53,
+      "smaPct": 1.66,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $111.04（低於 50日線 -3.9%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 111.04,
+        "sma20": 109.23,
+        "sma50": 115.53,
+        "sma200": 147.2,
+        "pctVsSma20": 1.66,
+        "pctVsSma50": -3.89,
+        "pctVsSma200": -24.56,
+        "volRatio": 0.54,
+        "low20": 92.27,
+        "high20": 126.0,
+        "change1dPct": -2.1
+      }
+    },
+    {
+      "ticker": "RLAY",
+      "cat": "pharma",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 24.72,
+      "date": "2026-12-31",
+      "regClose": 24.72,
+      "regChangePct": -0.6,
+      "sma20": 22.63,
+      "sma60": 19.97,
+      "smaPct": 9.26,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $24.72（vs20 +9.3% / vs50 +23.8%，2026 YTD +192.2%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 24.72,
+        "sma20": 22.63,
+        "sma50": 19.97,
+        "sma200": 17.36,
+        "pctVsSma20": 9.26,
+        "pctVsSma50": 23.76,
+        "pctVsSma200": 42.36,
+        "volRatio": 0.46,
+        "low20": 17.82,
+        "high20": 26.25,
+        "change1dPct": -0.6
+      }
+    },
+    {
+      "ticker": "MRNA",
+      "cat": "pharma",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 255.01,
+      "date": "2026-12-31",
+      "regClose": 255.01,
+      "regChangePct": -1.87,
+      "sma20": 244.33,
+      "sma60": 233.29,
+      "smaPct": 4.37,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $255.01（vs20 +4.4% / vs50 +9.3%，2026 YTD +764.7%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 255.01,
+        "sma20": 244.33,
+        "sma50": 233.29,
+        "sma200": 126.26,
+        "pctVsSma20": 4.37,
+        "pctVsSma50": 9.31,
+        "pctVsSma200": 101.98,
+        "volRatio": 0.55,
+        "low20": 208.51,
+        "high20": 282.5,
+        "change1dPct": -1.87
+      }
+    },
+    {
+      "ticker": "TMDX",
+      "cat": "pharma",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 91.2,
+      "date": "2026-12-31",
+      "regClose": 91.2,
+      "regChangePct": -1.39,
+      "sma20": 94.23,
+      "sma60": 87.84,
+      "smaPct": -3.21,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "回測月線・守 50 日線",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $91.20（跌破月線 $94.23，仍守 50日線 $87.84）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 91.2,
+        "sma20": 94.23,
+        "sma50": 87.84,
+        "sma200": 85.25,
+        "pctVsSma20": -3.21,
+        "pctVsSma50": 3.83,
+        "pctVsSma200": 6.97,
+        "volRatio": 0.53,
+        "low20": 85.0,
+        "high20": 100.29,
+        "change1dPct": -1.39
+      }
+    },
+    {
+      "ticker": "LLY",
+      "cat": "pharma",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 1326.73,
+      "date": "2026-12-31",
+      "regClose": 1326.73,
+      "regChangePct": -0.93,
+      "sma20": 1359.0,
+      "sma60": 1368.95,
+      "smaPct": -2.37,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $1326.73（低於 50日線 -3.1%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 1326.73,
+        "sma20": 1359.0,
+        "sma50": 1368.95,
+        "sma200": 1165.45,
+        "pctVsSma20": -2.37,
+        "pctVsSma50": -3.08,
+        "pctVsSma200": 13.84,
+        "volRatio": 0.7,
+        "low20": 1285.35,
+        "high20": 1451.26,
+        "change1dPct": -0.93
+      }
+    },
+    {
+      "ticker": "HAPN",
+      "cat": "lending",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 14.25,
+      "date": "2026-12-31",
+      "regClose": 14.25,
+      "regChangePct": 0.28,
+      "sma20": 14.57,
+      "sma60": 14.92,
+      "smaPct": -2.21,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $14.25（低於 50日線 -4.5%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 14.25,
+        "sma20": 14.57,
+        "sma50": 14.92,
+        "sma200": 16.59,
+        "pctVsSma20": -2.21,
+        "pctVsSma50": -4.49,
+        "pctVsSma200": -14.11,
+        "volRatio": 1.03,
+        "low20": 13.86,
+        "high20": 15.33,
+        "change1dPct": 0.28
+      }
+    },
+    {
+      "ticker": "PGY",
+      "cat": "lending",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 13.81,
+      "date": "2026-12-31",
+      "regClose": 13.81,
+      "regChangePct": -2.02,
+      "sma20": 14.75,
+      "sma60": 16.13,
+      "smaPct": -6.35,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $13.81（低於 50日線 -14.4%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 13.81,
+        "sma20": 14.75,
+        "sma50": 16.13,
+        "sma200": 16.56,
+        "pctVsSma20": -6.35,
+        "pctVsSma50": -14.36,
+        "pctVsSma200": -16.6,
+        "volRatio": 0.6,
+        "low20": 13.85,
+        "high20": 16.0,
+        "change1dPct": -2.02
+      }
+    },
+    {
+      "ticker": "SOFI",
+      "cat": "lending",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 12.65,
+      "date": "2026-12-31",
+      "regClose": 12.65,
+      "regChangePct": -0.39,
+      "sma20": 12.86,
+      "sma60": 14.2,
+      "smaPct": -1.6,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $12.65（低於 50日線 -10.9%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 12.65,
+        "sma20": 12.86,
+        "sma50": 14.2,
+        "sma200": 16.32,
+        "pctVsSma20": -1.6,
+        "pctVsSma50": -10.91,
+        "pctVsSma200": -22.5,
+        "volRatio": 0.89,
+        "low20": 11.7,
+        "high20": 14.06,
+        "change1dPct": -0.39
+      }
+    },
+    {
+      "ticker": "UPST",
+      "cat": "lending",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 16.96,
+      "date": "2026-12-31",
+      "regClose": 16.96,
+      "regChangePct": -0.59,
+      "sma20": 17.21,
+      "sma60": 19.1,
+      "smaPct": -1.45,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $16.96（低於 50日線 -11.2%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 16.96,
+        "sma20": 17.21,
+        "sma50": 19.1,
+        "sma200": 26.45,
+        "pctVsSma20": -1.45,
+        "pctVsSma50": -11.18,
+        "pctVsSma200": -35.87,
+        "volRatio": 1.07,
+        "low20": 15.4,
+        "high20": 18.76,
+        "change1dPct": -0.59
+      }
+    },
+    {
+      "ticker": "AFRM",
+      "cat": "lending",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 65.32,
+      "date": "2026-12-31",
+      "regClose": 65.32,
+      "regChangePct": -1.15,
+      "sma20": 65.72,
+      "sma60": 66.27,
+      "smaPct": -0.61,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $65.32（低於 50日線 -1.4%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 65.32,
+        "sma20": 65.72,
+        "sma50": 66.27,
+        "sma200": 68.33,
+        "pctVsSma20": -0.61,
+        "pctVsSma50": -1.43,
+        "pctVsSma200": -4.41,
+        "volRatio": 0.61,
+        "low20": 60.13,
+        "high20": 70.97,
+        "change1dPct": -1.15
+      }
+    },
+    {
+      "ticker": "ZS",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 301.12,
+      "date": "2026-12-31",
+      "regClose": 301.12,
+      "regChangePct": -1.07,
+      "sma20": 280.93,
+      "sma60": 246.84,
+      "smaPct": 7.19,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $301.12（vs20 +7.2% / vs50 +22.0%，2026 YTD +33.9%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 301.12,
+        "sma20": 280.93,
+        "sma50": 246.84,
+        "sma200": 181.69,
+        "pctVsSma20": 7.19,
+        "pctVsSma50": 21.99,
+        "pctVsSma200": 65.74,
+        "volRatio": 0.77,
+        "low20": 246.24,
+        "high20": 313.54,
+        "change1dPct": -1.07
+      }
+    },
+    {
+      "ticker": "CRWD",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 269.57,
+      "date": "2026-12-31",
+      "regClose": 269.57,
+      "regChangePct": -0.93,
+      "sma20": 251.74,
+      "sma60": 241.71,
+      "smaPct": 7.08,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $269.57（vs20 +7.1% / vs50 +11.5%，2026 YTD +130.0%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 269.57,
+        "sma20": 251.74,
+        "sma50": 241.71,
+        "sma200": 195.36,
+        "pctVsSma20": 7.08,
+        "pctVsSma50": 11.52,
+        "pctVsSma200": 37.99,
+        "volRatio": 0.79,
+        "low20": 222.05,
+        "high20": 280.66,
+        "change1dPct": -0.93
+      }
+    },
+    {
+      "ticker": "OKTA",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 248.97,
+      "date": "2026-12-31",
+      "regClose": 248.97,
+      "regChangePct": -2.0,
+      "sma20": 221.52,
+      "sma60": 207.09,
+      "smaPct": 12.39,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $248.97（vs20 +12.4% / vs50 +20.2%，2026 YTD +187.9%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 248.97,
+        "sma20": 221.52,
+        "sma50": 207.09,
+        "sma200": 150.37,
+        "pctVsSma20": 12.39,
+        "pctVsSma50": 20.22,
+        "pctVsSma200": 65.57,
+        "volRatio": 0.88,
+        "low20": 190.0,
+        "high20": 264.0,
+        "change1dPct": -2.0
+      }
+    },
+    {
+      "ticker": "NET",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 410.41,
+      "date": "2026-12-31",
+      "regClose": 410.41,
+      "regChangePct": -1.58,
+      "sma20": 371.4,
+      "sma60": 328.04,
+      "smaPct": 10.5,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $410.41（vs20 +10.5% / vs50 +25.1%，2026 YTD +108.2%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 410.41,
+        "sma20": 371.4,
+        "sma50": 328.04,
+        "sma200": 278.69,
+        "pctVsSma20": 10.5,
+        "pctVsSma50": 25.11,
+        "pctVsSma200": 47.26,
+        "volRatio": 0.41,
+        "low20": 303.64,
+        "high20": 428.15,
+        "change1dPct": -1.58
+      }
+    },
+    {
+      "ticker": "PANW",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 514.17,
+      "date": "2026-12-31",
+      "regClose": 514.17,
+      "regChangePct": -1.67,
+      "sma20": 474.83,
+      "sma60": 402.67,
+      "smaPct": 8.28,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $514.17（vs20 +8.3% / vs50 +27.7%，2026 YTD +179.1%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 514.17,
+        "sma20": 474.83,
+        "sma50": 402.67,
+        "sma200": 320.59,
+        "pctVsSma20": 8.28,
+        "pctVsSma50": 27.69,
+        "pctVsSma200": 60.38,
+        "volRatio": 0.73,
+        "low20": 386.45,
+        "high20": 535.85,
+        "change1dPct": -1.67
+      }
+    },
+    {
+      "ticker": "S",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 39.29,
+      "date": "2026-12-31",
+      "regClose": 39.29,
+      "regChangePct": -0.3,
+      "sma20": 33.33,
+      "sma60": 27.61,
+      "smaPct": 17.88,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $39.29（vs20 +17.9% / vs50 +42.3%，2026 YTD +161.9%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 39.29,
+        "sma20": 33.33,
+        "sma50": 27.61,
+        "sma200": 20.66,
+        "pctVsSma20": 17.88,
+        "pctVsSma50": 42.32,
+        "pctVsSma200": 90.19,
+        "volRatio": 1.01,
+        "low20": 24.69,
+        "high20": 41.23,
+        "change1dPct": -0.3
+      }
+    },
+    {
+      "ticker": "FTNT",
+      "cat": "security",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 213.67,
+      "date": "2026-12-31",
+      "regClose": 213.67,
+      "regChangePct": -0.54,
+      "sma20": 186.61,
+      "sma60": 158.88,
+      "smaPct": 14.5,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $213.67（vs20 +14.5% / vs50 +34.5%，2026 YTD +169.1%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 213.67,
+        "sma20": 186.61,
+        "sma50": 158.88,
+        "sma200": 144.32,
+        "pctVsSma20": 14.5,
+        "pctVsSma50": 34.48,
+        "pctVsSma200": 48.06,
+        "volRatio": 0.7,
+        "low20": 141.96,
+        "high20": 219.0,
+        "change1dPct": -0.54
+      }
+    },
+    {
+      "ticker": "CRM",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 152.53,
+      "date": "2026-12-31",
+      "regClose": 152.53,
+      "regChangePct": -0.27,
+      "sma20": 163.65,
+      "sma60": 194.32,
+      "smaPct": -6.8,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $152.53（低於 50日線 -21.5%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 152.53,
+        "sma20": 163.65,
+        "sma50": 194.32,
+        "sma200": 194.95,
+        "pctVsSma20": -6.8,
+        "pctVsSma50": -21.51,
+        "pctVsSma200": -21.76,
+        "volRatio": 0.55,
+        "low20": 152.72,
+        "high20": 196.57,
+        "change1dPct": -0.27
+      },
+      "note": "【事】12/31 收 $152.53（2026 年 -42.42%，近 20 日 -20.71%），Q4 cRPO 指引偏弱後持續破底，壓在 SMA50 下方 -21.5%。"
+    },
+    {
+      "ticker": "SHOP",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 172.11,
+      "date": "2026-12-31",
+      "regClose": 172.11,
+      "regChangePct": -2.24,
+      "sma20": 164.2,
+      "sma60": 155.11,
+      "smaPct": 4.82,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $172.11（vs20 +4.8% / vs50 +11.0%，2026 YTD +6.9%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 172.11,
+        "sma20": 164.2,
+        "sma50": 155.11,
+        "sma200": 135.2,
+        "pctVsSma20": 4.82,
+        "pctVsSma50": 10.96,
+        "pctVsSma200": 27.3,
+        "volRatio": 0.38,
+        "low20": 137.53,
+        "high20": 184.5,
+        "change1dPct": -2.24
+      }
+    },
+    {
+      "ticker": "EBAY",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 95.55,
+      "date": "2026-12-31",
+      "regClose": 95.55,
+      "regChangePct": 0.22,
+      "sma20": 101.83,
+      "sma60": 112.0,
+      "smaPct": -6.17,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $95.55（低於 50日線 -14.7%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 95.55,
+        "sma20": 101.83,
+        "sma50": 112.0,
+        "sma200": 108.36,
+        "pctVsSma20": -6.17,
+        "pctVsSma50": -14.69,
+        "pctVsSma200": -11.82,
+        "volRatio": 0.6,
+        "low20": 95.1,
+        "high20": 111.49,
+        "change1dPct": 0.22
+      }
+    },
+    {
+      "ticker": "HUBS",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 159.32,
+      "date": "2026-12-31",
+      "regClose": 159.32,
+      "regChangePct": 0.3,
+      "sma20": 168.63,
+      "sma60": 199.61,
+      "smaPct": -5.52,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $159.32（低於 50日線 -20.2%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 159.32,
+        "sma20": 168.63,
+        "sma50": 199.61,
+        "sma200": 215.14,
+        "pctVsSma20": -5.52,
+        "pctVsSma50": -20.18,
+        "pctVsSma200": -25.95,
+        "volRatio": 0.76,
+        "low20": 155.51,
+        "high20": 205.11,
+        "change1dPct": 0.3
+      }
+    },
+    {
+      "ticker": "VEEV",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 277.59,
+      "date": "2026-12-31",
+      "regClose": 277.59,
+      "regChangePct": -0.13,
+      "sma20": 272.17,
+      "sma60": 286.4,
+      "smaPct": 1.99,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $277.59（低於 50日線 -3.1%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 277.59,
+        "sma20": 272.17,
+        "sma50": 286.4,
+        "sma200": 227.6,
+        "pctVsSma20": 1.99,
+        "pctVsSma50": -3.08,
+        "pctVsSma200": 21.97,
+        "volRatio": 0.41,
+        "low20": 242.35,
+        "high20": 286.5,
+        "change1dPct": -0.13
+      }
+    },
+    {
+      "ticker": "APP",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 493.24,
+      "date": "2026-12-31",
+      "regClose": 493.24,
+      "regChangePct": -0.38,
+      "sma20": 458.32,
+      "sma60": 389.14,
+      "smaPct": 7.62,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $493.24（vs20 +7.6% / vs50 +26.8%，2026 YTD -26.8%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 493.24,
+        "sma20": 458.32,
+        "sma50": 389.14,
+        "sma200": 404.93,
+        "pctVsSma20": 7.62,
+        "pctVsSma50": 26.75,
+        "pctVsSma200": 21.81,
+        "volRatio": 0.56,
+        "low20": 378.0,
+        "high20": 509.68,
+        "change1dPct": -0.38
+      },
+      "note": "【事】12/31 收 $493.24（近 20 日 +16.78%、2026 年 -26.80%），毛利 89%、Fwd P/E 19.1×，穩守三條均線（+7.6% / +26.8% / +21.8%），留意短線距 50 日線乖離偏大。"
+    },
+    {
+      "ticker": "SPOT",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 624.02,
+      "date": "2026-12-31",
+      "regClose": 624.02,
+      "regChangePct": 0.18,
+      "sma20": 622.3,
+      "sma60": 606.32,
+      "smaPct": 0.28,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $624.02（vs20 +0.3% / vs50 +2.9%，2026 YTD +7.5%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 624.02,
+        "sma20": 622.3,
+        "sma50": 606.32,
+        "sma200": 522.38,
+        "pctVsSma20": 0.28,
+        "pctVsSma50": 2.92,
+        "pctVsSma200": 19.46,
+        "volRatio": 0.71,
+        "low20": 578.04,
+        "high20": 657.49,
+        "change1dPct": 0.18
+      }
+    },
+    {
+      "ticker": "DUOL",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 173.78,
+      "date": "2026-12-31",
+      "regClose": 173.78,
+      "regChangePct": 1.58,
+      "sma20": 167.43,
+      "sma60": 156.83,
+      "smaPct": 3.79,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $173.78（vs20 +3.8% / vs50 +10.8%，2026 YTD -1.0%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 173.78,
+        "sma20": 167.43,
+        "sma50": 156.83,
+        "sma200": 132.62,
+        "pctVsSma20": 3.79,
+        "pctVsSma50": 10.81,
+        "pctVsSma200": 31.03,
+        "volRatio": 0.55,
+        "low20": 145.81,
+        "high20": 182.0,
+        "change1dPct": 1.58
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 210.54,
+      "date": "2026-12-31",
+      "regClose": 210.54,
+      "regChangePct": -1.12,
+      "sma20": 193.71,
+      "sma60": 181.89,
+      "smaPct": 8.69,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $210.54（vs20 +8.7% / vs50 +15.8%，2026 YTD +18.4%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 210.54,
+        "sma20": 193.71,
+        "sma50": 181.89,
+        "sma200": 160.05,
+        "pctVsSma20": 8.69,
+        "pctVsSma50": 15.75,
+        "pctVsSma200": 31.55,
+        "volRatio": 0.85,
+        "low20": 173.11,
+        "high20": 216.19,
+        "change1dPct": -1.12
+      }
+    },
+    {
+      "ticker": "SNOW",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 312.8,
+      "date": "2026-12-31",
+      "regClose": 312.8,
+      "regChangePct": 1.93,
+      "sma20": 291.18,
+      "sma60": 293.33,
+      "smaPct": 7.43,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $312.80（vs20 +7.4% / vs50 +6.6%，2026 YTD +42.6%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 312.8,
+        "sma20": 291.18,
+        "sma50": 293.33,
+        "sma200": 261.07,
+        "pctVsSma20": 7.43,
+        "pctVsSma50": 6.64,
+        "pctVsSma200": 19.82,
+        "volRatio": 0.64,
+        "low20": 262.36,
+        "high20": 317.99,
+        "change1dPct": 1.93
+      }
+    },
+    {
+      "ticker": "PINS",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 19.58,
+      "date": "2026-12-31",
+      "regClose": 19.58,
+      "regChangePct": -0.51,
+      "sma20": 20.16,
+      "sma60": 19.91,
+      "smaPct": -2.9,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "回測月線・守 50 日線",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $19.58（跌破月線 $20.16，仍守 50日線 $19.91）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 19.58,
+        "sma20": 20.16,
+        "sma50": 19.91,
+        "sma200": 20.61,
+        "pctVsSma20": -2.9,
+        "pctVsSma50": -1.63,
+        "pctVsSma200": -5.02,
+        "volRatio": 0.9,
+        "low20": 18.53,
+        "high20": 22.34,
+        "change1dPct": -0.51
+      }
+    },
+    {
+      "ticker": "NOW",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 81.63,
+      "date": "2026-12-31",
+      "regClose": 81.63,
+      "regChangePct": 0.75,
+      "sma20": 80.47,
+      "sma60": 97.84,
+      "smaPct": 1.44,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $81.63（低於 50日線 -16.6%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 81.63,
+        "sma20": 80.47,
+        "sma50": 97.84,
+        "sma200": 109.66,
+        "pctVsSma20": 1.44,
+        "pctVsSma50": -16.57,
+        "pctVsSma200": -25.56,
+        "volRatio": 0.87,
+        "low20": 74.24,
+        "high20": 91.34,
+        "change1dPct": 0.75
+      }
+    },
+    {
+      "ticker": "RDDT",
+      "cat": "apps",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 104.87,
+      "date": "2026-12-31",
+      "regClose": 104.87,
+      "regChangePct": -2.53,
+      "sma20": 102.99,
+      "sma60": 104.64,
+      "smaPct": 1.82,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "三均線多頭・帶量",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $104.87（vs20 +1.8% / vs50 +0.2%，2026 YTD -54.4%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 104.87,
+        "sma20": 102.99,
+        "sma50": 104.64,
+        "sma200": 146.2,
+        "pctVsSma20": 1.82,
+        "pctVsSma50": 0.22,
+        "pctVsSma200": -28.27,
+        "volRatio": 1.65,
+        "low20": 88.45,
+        "high20": 117.4,
+        "change1dPct": -2.53
+      }
+    },
+    {
+      "ticker": "CL",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 94.06,
+      "date": "2026-12-31",
+      "regClose": 94.06,
+      "regChangePct": -0.15,
+      "sma20": 96.27,
+      "sma60": 96.81,
+      "smaPct": -2.3,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $94.06（低於 50日線 -2.8%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 94.06,
+        "sma20": 96.27,
+        "sma50": 96.81,
+        "sma200": 90.82,
+        "pctVsSma20": -2.3,
+        "pctVsSma50": -2.84,
+        "pctVsSma200": 3.57,
+        "volRatio": 0.51,
+        "low20": 92.93,
+        "high20": 100.41,
+        "change1dPct": -0.15
+      }
+    },
+    {
+      "ticker": "PG",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 172.63,
+      "date": "2026-12-31",
+      "regClose": 172.63,
+      "regChangePct": -0.7,
+      "sma20": 174.37,
+      "sma60": 169.96,
+      "smaPct": -1.0,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "回測月線・守 50 日線",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $172.63（跌破月線 $174.37，仍守 50日線 $169.96）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 172.63,
+        "sma20": 174.37,
+        "sma50": 169.96,
+        "sma200": 152.35,
+        "pctVsSma20": -1.0,
+        "pctVsSma50": 1.57,
+        "pctVsSma200": 13.31,
+        "volRatio": 0.66,
+        "low20": 169.69,
+        "high20": 178.24,
+        "change1dPct": -0.7
+      }
+    },
+    {
+      "ticker": "LMT",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 628.87,
+      "date": "2026-12-31",
+      "regClose": 628.87,
+      "regChangePct": -0.86,
+      "sma20": 614.09,
+      "sma60": 605.78,
+      "smaPct": 2.41,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $628.87（vs20 +2.4% / vs50 +3.8%，2026 YTD +30.0%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 628.87,
+        "sma20": 614.09,
+        "sma50": 605.78,
+        "sma200": 562.28,
+        "pctVsSma20": 2.41,
+        "pctVsSma50": 3.81,
+        "pctVsSma200": 11.84,
+        "volRatio": 0.85,
+        "low20": 570.26,
+        "high20": 635.99,
+        "change1dPct": -0.86
+      },
+      "note": "【事】12/31 收 $628.87（2026 年 +30.02%），重新站穩 20/50/200 三條均線（+2.4% / +3.8% / +11.8%），Fwd P/E 17.9×，地緣政治與防禦需求支撐。"
+    },
+    {
+      "ticker": "GD",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 380.81,
+      "date": "2026-12-31",
+      "regClose": 380.81,
+      "regChangePct": -0.54,
+      "sma20": 374.51,
+      "sma60": 365.4,
+      "smaPct": 1.68,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $380.81（vs20 +1.7% / vs50 +4.2%，2026 YTD +13.1%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 380.81,
+        "sma20": 374.51,
+        "sma50": 365.4,
+        "sma200": 357.17,
+        "pctVsSma20": 1.68,
+        "pctVsSma50": 4.22,
+        "pctVsSma200": 6.62,
+        "volRatio": 0.79,
+        "low20": 352.21,
+        "high20": 384.89,
+        "change1dPct": -0.54
+      },
+      "note": "【事】12/31 收 $380.81（2026 年 +13.11%），重新站穩 20/50/200 三條均線（+1.7% / +4.2% / +6.6%），Fwd P/E 18.9×。"
+    },
+    {
+      "ticker": "CMCSA",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 27.28,
+      "date": "2026-12-31",
+      "regClose": 27.28,
+      "regChangePct": -0.33,
+      "sma20": 26.43,
+      "sma60": 25.14,
+      "smaPct": 3.21,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $27.28（vs20 +3.2% / vs50 +8.5%，2026 YTD -2.6%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 27.28,
+        "sma20": 26.43,
+        "sma50": 25.14,
+        "sma200": 25.06,
+        "pctVsSma20": 3.21,
+        "pctVsSma50": 8.49,
+        "pctVsSma200": 8.85,
+        "volRatio": 0.56,
+        "low20": 24.36,
+        "high20": 27.69,
+        "change1dPct": -0.33
+      }
+    },
+    {
+      "ticker": "ACN",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 234.04,
+      "date": "2026-12-31",
+      "regClose": 234.04,
+      "regChangePct": 1.21,
+      "sma20": 233.16,
+      "sma60": 240.16,
+      "smaPct": 0.38,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $234.04（低於 50日線 -2.5%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 234.04,
+        "sma20": 233.16,
+        "sma50": 240.16,
+        "sma200": 192.72,
+        "pctVsSma20": 0.38,
+        "pctVsSma50": -2.55,
+        "pctVsSma200": 21.44,
+        "volRatio": 0.49,
+        "low20": 210.63,
+        "high20": 265.05,
+        "change1dPct": 1.21
+      }
+    },
+    {
+      "ticker": "ITW",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 272.77,
+      "date": "2026-12-31",
+      "regClose": 272.77,
+      "regChangePct": -1.46,
+      "sma20": 277.55,
+      "sma60": 280.67,
+      "smaPct": -1.72,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $272.77（低於 50日線 -2.8%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 272.77,
+        "sma20": 277.55,
+        "sma50": 280.67,
+        "sma200": 271.17,
+        "pctVsSma20": -1.72,
+        "pctVsSma50": -2.82,
+        "pctVsSma200": 0.59,
+        "volRatio": 0.71,
+        "low20": 263.1,
+        "high20": 293.86,
+        "change1dPct": -1.46
+      }
+    },
+    {
+      "ticker": "IBM",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 279.22,
+      "date": "2026-12-31",
+      "regClose": 279.22,
+      "regChangePct": -2.23,
+      "sma20": 277.31,
+      "sma60": 258.22,
+      "smaPct": 0.69,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "站穩 SMA20 與 SMA50",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $279.22（vs20 +0.7% / vs50 +8.1%，2026 YTD -5.7%）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 279.22,
+        "sma20": 277.31,
+        "sma50": 258.22,
+        "sma200": 246.78,
+        "pctVsSma20": 0.69,
+        "pctVsSma50": 8.13,
+        "pctVsSma200": 13.14,
+        "volRatio": 0.5,
+        "low20": 247.43,
+        "high20": 290.34,
+        "change1dPct": -2.23
+      },
+      "note": "【事】12/31 收 $279.22（2026 年 -5.74%），防禦性價值科技中穩守三條均線（+0.7% / +8.1% / +13.1%），Fwd P/E 17.8×；惟淨負債比略高於嚴格門檻。"
+    },
+    {
+      "ticker": "KO",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 93.24,
+      "date": "2026-12-31",
+      "regClose": 93.24,
+      "regChangePct": -0.92,
+      "sma20": 94.3,
+      "sma60": 95.14,
+      "smaPct": -1.13,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $93.24（低於 50日線 -2.0%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 93.24,
+        "sma20": 94.3,
+        "sma50": 95.14,
+        "sma200": 86.04,
+        "pctVsSma20": -1.13,
+        "pctVsSma50": -1.99,
+        "pctVsSma200": 8.36,
+        "volRatio": 0.64,
+        "low20": 91.69,
+        "high20": 97.19,
+        "change1dPct": -0.92
+      }
+    },
+    {
+      "ticker": "COST",
+      "cat": "value",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 1051.37,
+      "date": "2026-12-31",
+      "regClose": 1051.37,
+      "regChangePct": -0.23,
+      "sma20": 1054.68,
+      "sma60": 1057.67,
+      "smaPct": -0.31,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $1051.37（低於 50日線 -0.6%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 1051.37,
+        "sma20": 1054.68,
+        "sma50": 1057.67,
+        "sma200": 987.94,
+        "pctVsSma20": -0.31,
+        "pctVsSma50": -0.6,
+        "pctVsSma200": 6.42,
+        "volRatio": 0.5,
+        "low20": 997.06,
+        "high20": 1118.45,
+        "change1dPct": -0.23
+      }
+    },
+    {
+      "ticker": "ANT",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 144.7,
+      "date": "2026-12-31",
+      "regClose": 144.7,
+      "regChangePct": -5.65,
+      "sma20": 135.56,
+      "sma60": null,
+      "smaPct": 6.75,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "觀望",
+          "k": "watch"
+        },
+        {
+          "t": "資料未滿 50 日",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $144.70（vs20 +6.8%，未滿 50 日均線）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 144.7,
+        "sma20": 135.56,
+        "sma50": null,
+        "sma200": null,
+        "pctVsSma20": 6.75,
+        "pctVsSma50": null,
+        "pctVsSma200": null,
+        "volRatio": 0.68,
+        "low20": 106.31,
+        "high20": 161.87,
+        "change1dPct": -5.65
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 158.28,
+      "date": "2026-12-31",
+      "regClose": 158.28,
+      "regChangePct": -1.31,
+      "sma20": 160.14,
+      "sma60": 166.25,
+      "smaPct": -1.16,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $158.28（低於 50日線 -4.8%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 158.28,
+        "sma20": 160.14,
+        "sma50": 166.25,
+        "sma200": 173.77,
+        "pctVsSma20": -1.16,
+        "pctVsSma50": -4.8,
+        "pctVsSma200": -8.91,
+        "volRatio": 0.62,
+        "low20": 145.82,
+        "high20": 170.72,
+        "change1dPct": -1.31
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "cat": "chip",
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 83.77,
+      "date": "2026-12-31",
+      "regClose": 83.77,
+      "regChangePct": -2.08,
+      "sma20": 89.71,
+      "sma60": 106.66,
+      "smaPct": -6.63,
+      "smaPos": "down",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $83.77（低於 50日線 -21.5%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 83.77,
+        "sma20": 89.71,
+        "sma50": 106.66,
+        "sma200": 162.25,
+        "pctVsSma20": -6.63,
+        "pctVsSma50": -21.46,
+        "pctVsSma200": -48.37,
+        "volRatio": 0.68,
+        "low20": 82.11,
+        "high20": 106.48,
+        "change1dPct": -2.08
+      },
+      "note": "【事】12/31 收 $83.77（2026 年 +182.32%），受記憶體週期見頂疑慮（MU 財報後利多不漲）壓抑，低於 SMA20（-6.6%）／SMA50（-21.5%）。"
     },
     {
       "ticker": "SPY",
       "cat": "value",
-      "asOf": "2026-12-16 台北",
-      "note": "【媒】12/15 受批發物價通膨黏性與 10 年期美債殖利率升至 4.84% 影響，標普 500 跌 -1.30% 收 6,893、那斯達克跌 -0.87% 收 23,106、道瓊跌 -1.62% 抹去今年漲幅；關注明日 12/17 盤後 Micron（MU）財報與 12/18 日本央行（BoJ）決議。"
+      "asOf": "2027-01-01 台北（美東 2026-12-31 封關）",
+      "price": 723.41,
+      "date": "2026-12-31",
+      "regClose": 723.41,
+      "regChangePct": -0.85,
+      "sma20": 721.89,
+      "sma60": 735.76,
+      "smaPct": 0.21,
+      "smaPos": "up",
+      "call": [
+        {
+          "t": "不建議",
+          "k": "no"
+        },
+        {
+          "t": "價格規則，非基本面",
+          "k": "soft"
+        }
+      ],
+      "changeReason": "12/31 收 $723.41（低於 50日線 -1.7%，SMA20 < SMA50）",
+      "px": {
+        "date": "2026-12-31",
+        "close": 723.41,
+        "sma20": 721.89,
+        "sma50": 735.76,
+        "sma200": 738.34,
+        "pctVsSma20": 0.21,
+        "pctVsSma50": -1.68,
+        "pctVsSma200": -2.02,
+        "volRatio": 1.28,
+        "low20": 687.76,
+        "high20": 741.32,
+        "change1dPct": -0.85
+      },
+      "note": "【事／媒】2026 封關日（12/31）標普 500 收 7,331.44（-61.96 點，約 86% 成分股收跌），那斯達克 24,729.82，道瓊 49,962.51，10Y 美債殖利率 5.07%，銅關稅 2027/01/01 生效。【事】12/30 公布 12 月 FOMC 會議紀要偏鷹（11 月 PCE 3.8%、核心 PCE 3.4%），CME 預估 2027/01/27 升息 1 碼機率達 85%（Kalshi 90%），3 月達 4.50–4.75% 機率 64.1%。"
     }
   ]
 }
